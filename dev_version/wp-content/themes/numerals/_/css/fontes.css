@@ -1,0 +1,53 @@
+/* ==========================================================
+   Tipografia Numerals (inspirada no estilo do sparkbit.pl)
+   Serifada fina para títulos e texto, grotesca para subtítulos.
+   Carregado depois de main.min.css e price.css, só sobrescreve fontes.
+   ========================================================== */
+:root {
+  --fonte-serifa: "Newsreader", Georgia, "Times New Roman", serif;
+  --fonte-grotesca: "Inter Tight", "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Texto corrido, links e menu: serifada fina */
+body, input, select, textarea,
+.section--impact .wrapper .block .section--comments .section-header p,
+.section--hero .search-form .input-group--placeholder input {
+  font-family: var(--fonte-serifa);
+  font-weight: 350;
+  font-optical-sizing: auto;
+}
+
+/* Títulos grandes: serifada fina com espaçamento apertado */
+.h1, h1,
+.h2, h2,
+.headline--large,
+.post-link--wide .title {
+  font-family: var(--fonte-serifa);
+  font-weight: 350;
+  letter-spacing: -0.03em;
+  line-height: 1.08;
+}
+
+/* Subtítulos: grotesca média */
+.h3, h3,
+.h4, h4,
+.enumeration li .value,
+.section--impact .wrapper .block p {
+  font-family: var(--fonte-grotesca);
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
+
+/* Depoimentos: serifada itálica */
+.testimonial .testimonial-content {
+  font-family: var(--fonte-serifa);
+  font-style: italic;
+  font-weight: 350;
+}
+
+/* Botões, rótulos e gráficos (inclusive textos dentro de SVG) */
+button, .button--more,
+[class*="chart-label"],
+svg text {
+  font-family: var(--fonte-grotesca);
+}

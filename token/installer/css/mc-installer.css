@@ -1,0 +1,70 @@
+/* Instalador do M&C Token no padrão visual M&C (creme, grafite e coral; Manrope + Instrument Serif).
+   Carregado depois do style.min.css original do instalador. */
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+:root{
+  --mc-bg:#f8f7f3; --mc-raised:#f4f3ee; --mc-ink:#242521; --mc-muted:#66685f; --mc-subtle:#70716a;
+  --mc-border:#e4e3dc; --mc-line:#d3d2c9; --mc-coral:#fa5a50; --mc-coral-hover:#e2463c; --mc-coral-ink:#c93c31;
+  --mc-coral-soft:#fff1ef; --mc-live:#42715a; --mc-danger:#b63d3d;
+}
+html,body{font-family:"Manrope",system-ui,-apple-system,sans-serif;color:#4a4b44;font-weight:400}
+h1,h2,h3,h4,h5,h6{font-family:"Manrope",system-ui,sans-serif;color:var(--mc-ink);letter-spacing:-0.02em}
+a{color:var(--mc-coral-ink)}
+
+/* Fundo: creme com brilho coral suave (sem a foto de montanha) */
+.master{background:radial-gradient(55% 45% at 85% 10%,rgba(250,90,80,.16) 0%,rgba(250,90,80,0) 70%),
+                   radial-gradient(45% 40% at 10% 95%,rgba(250,90,80,.10) 0%,rgba(250,90,80,0) 70%),var(--mc-bg)!important;padding:40px 16px}
+
+/* Cartão */
+.box{width:520px;max-width:100%;border-radius:20px;box-shadow:0 0 0 1px var(--mc-border),0 30px 60px -30px rgba(44,37,21,.35);overflow:hidden}
+.header{background:var(--mc-ink);padding:30px 30px 46px;border-radius:0;position:relative}
+.header:before{content:"";display:block;height:30px;margin:0 auto 16px;background:url("../../images/logo-light2x.png") center/contain no-repeat}
+.header__title{color:#fff;font-weight:600;font-size:22px;letter-spacing:-0.03em}
+.header__title .fa{color:var(--mc-coral);margin-right:6px}
+
+/* Etapas */
+.step__divider{background-color:#4a4b44}
+.step__icon{background-color:#4a4b44;color:#c4bfb0}
+.step__item.active .step__icon,.step__item.active ~ .step__divider,.step__item.active ~ .step__item .step__icon{background-color:var(--mc-coral);color:#fff}
+.step__item.active .step__icon:hover,.step__item.active ~ .step__item .step__icon:hover{background-color:var(--mc-coral-hover)}
+.step__icon a,.step__item a{color:inherit}
+
+/* Conteúdo */
+.main{background:#fff;border-radius:0;padding:40px 36px 30px;font-size:14px;line-height:1.6}
+.main p{color:#4a4b44}
+.main code,.main pre{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.main pre{background:var(--mc-ink);color:#f2efe6;border-radius:12px}
+
+/* Botões em pílula coral */
+.button,input[type=submit]{background:var(--mc-coral);color:#fff;border:0;border-radius:999px;padding:10px 24px;font-weight:600;font-family:inherit;
+  box-shadow:inset 0 0 0 1px rgba(36,37,33,.1),inset 0 1px 0 rgba(255,255,255,.35);transition:background-color .2s ease}
+.button:hover,input[type=submit]:hover{background:var(--mc-coral-hover);color:#fff;box-shadow:inset 0 0 0 1px rgba(36,37,33,.1)}
+.button--light{background:#fff;color:var(--mc-ink);border:1px solid var(--mc-border);box-shadow:none}
+.button--light:hover{background:var(--mc-raised);color:var(--mc-ink);box-shadow:none}
+
+/* Listas de requisitos e permissões */
+.list{border:1px solid var(--mc-border);border-radius:14px;overflow:hidden}
+.list__item{border-bottom:1px solid var(--mc-border);color:#4a4b44}
+.list .list__item.list__title{background:var(--mc-raised);color:var(--mc-ink);font-weight:600}
+.list__item.success .fa:before,.list .list__item.list__title.success span,.list .list__item.list__title.success .fa:before{color:var(--mc-live)}
+.list__item.error .fa:before,.list .list__item.list__title.error span,.list .list__item.list__title.error .fa:before{color:var(--mc-danger)}
+
+/* Formulários */
+input[type=text],input[type=password],input[type=url],input[type=number],input[type=email],select,textarea{
+  border:1px solid var(--mc-border)!important;border-radius:12px!important;background:#fff;color:var(--mc-ink);font-family:inherit;font-size:14px}
+input:focus,select:focus,textarea:focus{border-color:var(--mc-coral)!important;box-shadow:0 0 0 3px rgba(250,90,80,.15);outline:none}
+label{color:var(--mc-ink);font-weight:600}
+.tabs .tab-label{color:var(--mc-subtle);font-weight:600}
+.tabs .tab-input:checked+.tab-label{color:var(--mc-coral-ink);box-shadow:inset 0 -2px 0 var(--mc-coral)}
+.tabs .tab-label:hover{color:var(--mc-ink)}
+.form-group.has-error input,.form-group.has-error select,.form-group.has-error textarea{border-color:var(--mc-danger)!important}
+.form-group.has-error .error-block{color:var(--mc-danger)}
+
+/* Alertas */
+.alert{background:var(--mc-raised);border-radius:12px;color:var(--mc-ink)}
+.alert.alert-danger{background:#fbe3e1;color:var(--mc-danger)}
+.alert.alert-danger h4{color:var(--mc-danger)}
+
+/* Listas de seleção com altura confortável (o original cortava o texto) */
+select{height:auto!important;min-height:42px;padding:9px 12px!important;line-height:1.4}
+input[type=text],input[type=password],input[type=url],input[type=number],input[type=email]{padding:10px 12px!important}

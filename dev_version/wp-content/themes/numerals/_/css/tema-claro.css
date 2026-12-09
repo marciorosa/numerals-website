@@ -1,0 +1,617 @@
+/* ==========================================================
+   Tema claro Numerals (estilo minimalista, inspirado no sparkbit.pl)
+   Fundos que eram azuis passam a ser brancos, com texto preto.
+   Carregado por último: para voltar ao tema anterior, basta remover
+   a linha que carrega este arquivo em inc/header.php.
+   ========================================================== */
+:root {
+  --claro-fundo: #ffffff;
+  --claro-texto: #000000;
+  --claro-linha: #e6e6e6;
+  --claro-cinza: #e6e6e6;   /* cinza de fundo padrão (mesmo do sparkbit.pl) */
+}
+
+/* Zonas que eram azuis */
+.theme--brand,
+header.header,
+footer.footer,
+nav.nav--main,
+.preloader {
+  background: var(--claro-fundo) !important;
+  color: var(--claro-texto) !important;
+}
+
+/* Faixas decorativas (pseudo-elementos) que eram azuis */
+.theme--brand::before,
+.theme--brand::after,
+header.header .wrapper::before,
+header.header::before,
+header.header::after {
+  background: var(--claro-fundo) !important;
+}
+
+/* Todo o texto dentro dessas zonas fica preto */
+.theme--brand *,
+header.header *,
+footer.footer *,
+nav.nav--main * {
+  color: var(--claro-texto) !important;
+  border-color: var(--claro-texto);
+}
+
+/* Linhas finas separando cabeçalho, seções e rodapé */
+/* Cabeçalho sem traço embaixo e cobrindo as linhas verticais da grade decorativa */
+header.header { border-bottom: 0 !important; z-index: 6020 !important; }
+footer.footer { border-top: 1px solid var(--claro-linha); }
+.theme--brand + .theme--brand { border-top: 1px solid var(--claro-linha); }
+
+/* Ícones SVG do cabeçalho e da tela de carregamento em preto */
+header.header svg [fill]:not([fill="none"]),
+.preloader svg [fill]:not([fill="none"]) { fill: var(--claro-texto) !important; }
+header.header svg [stroke]:not([stroke="none"]),
+.preloader svg [stroke]:not([stroke="none"]) { stroke: var(--claro-texto) !important; }
+
+/* Logos de tecnologia (PNG brancos) viram pretos sobre o fundo branco */
+.theme--brand img { filter: invert(1); }
+
+/* Logo (pintado de branco pela classe .cls-1 dentro do SVG) */
+header.header .logo svg .cls-1,
+.preloader svg .cls-1 { fill: var(--claro-texto) !important; }
+
+/* Ícone do menu (hambúrguer) */
+header.header .burger::before,
+header.header .burger::after,
+header.header .burger span,
+header.header .burger span::before,
+header.header .burger span::after { background: var(--claro-texto) !important; }
+
+/* Seleção de texto */
+::selection { background: #000; color: #fff; }
+::-moz-selection { background: #000; color: #fff; }
+
+/* ----------------------------------------------------------
+   Linhas, ícones e efeitos que eram brancos sobre o azul
+   (agora pretos ou cinza, como no sparkbit.pl)
+   ---------------------------------------------------------- */
+
+/* Gráficos animados, ícones e setas desenhados em branco (SVG):
+   invertemos o desenho inteiro, assim o branco vira preto sem
+   quebrar as máscaras e animações. Sai em preto e cinza, como na referência. */
+.theme--brand svg,
+footer.footer svg {
+  filter: grayscale(1) invert(1);
+}
+
+/* Preenchimento animado dos itens do menu no hover: cinza claro, texto preto */
+nav.nav--main .menu-item::after,
+header.header .menu-item::after { background: #ededed !important; }
+nav.nav--main .menu-item a,
+nav.nav--main .menu-item:hover a { color: var(--claro-texto) !important; position: relative; z-index: 3; }
+
+/* "saiba mais +": o traço e o sinal de + */
+.button--more .label::before,
+.button--more .label::after { background: var(--claro-texto) !important; }
+
+/* Preenchimento do "saiba mais" ao passar o mouse: cinza claro */
+.theme--brand .button--more::after,
+.theme--dimmed .button--more::after { background: #ededed !important; }
+
+/* Setas do carrossel de depoimentos */
+.slider-buttons .button::after { background: var(--claro-texto) !important; }
+.slider-buttons .button { border-color: var(--claro-texto) !important; }
+
+/* ----------------------------------------------------------
+   Formulários (Contato e demais): campos brancos com borda preta
+   ---------------------------------------------------------- */
+main :is(input:not([type="submit"]):not([type="button"]):not([type="checkbox"]):not([type="radio"]), textarea, select):not(.theme--dark *) {
+  background: var(--claro-fundo) !important;
+  color: var(--claro-texto) !important;
+  border: 1px solid var(--claro-texto) !important;
+}
+main :is(input, textarea):not(.theme--dark *):-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px var(--claro-fundo) inset !important;
+  -webkit-text-fill-color: var(--claro-texto) !important;
+}
+main .input-group--placeholder label:not(.theme--dark *) { color: #8a8a8a !important; }
+main :is(input, textarea)::placeholder { color: #8a8a8a; }
+
+/* Blocos de destaque que eram azuis (ex.: "RH na Numerals é OH!" em Carreiras): cinza padrão */
+.theme--primary {
+  background: var(--claro-cinza) !important;
+  color: var(--claro-texto) !important;
+}
+.theme--primary * { color: var(--claro-texto) !important; }
+.theme--primary svg { filter: grayscale(1) invert(1); }
+
+/* Preenchimento ao passar o mouse nos botões de bloco (vagas): cinza claro */
+.button--block::after { background: #ededed !important; }
+
+/* ----------------------------------------------------------
+   Página Soluções (blockchain.css): seções que eram azuis
+   ---------------------------------------------------------- */
+.c-navbar, .c-navbar::before,
+.c-navbar__wrapper-menu, .c-navbar__wrapper-menu::before,
+.c-section-four-blockchains-landingpage__section-one,
+.c-section-two-machine-learning-landingpage,
+.c-section-six-machine-learning-landingpage__full-width,
+.c-section-five-telematics-landingpage,
+.c-footer {
+  background-color: var(--claro-fundo) !important;
+  color: var(--claro-texto) !important;
+}
+.c-section-four-blockchains-landingpage__section-one { border-top: 1px solid var(--claro-linha); border-bottom: 1px solid var(--claro-linha); }
+.c-section-four-blockchains-landingpage__section-one h1 { color: var(--claro-texto) !important; }
+
+/* ----------------------------------------------------------
+   Fundos cinza: todos no cinza padrão da referência (#e6e6e6),
+   com texto preto
+   ---------------------------------------------------------- */
+.theme--dimmed,
+.theme--gray,
+.c-section-two-blockchains-landingpage__full-width,
+.c-section-four-blockchains-landingpage__section-two,
+.c-section-five-blockchains-landingpage__section-two,
+.c-section-bpi-blockchains-landingpage__section-two,
+.c-section-seven-blockchains-landingpage,
+.c-section-five-machine-learning-landingpage,
+.c-section-nine-machine-learning-landingpage,
+.c-section-ten-machine-learning-landingpage__section-two,
+.c-section-eleven-machine-learning-landingpage__section-two,
+.c-section-four-telematics-landingpage,
+.c-section-eight-telematics-landingpage,
+.c-section-two-telematics-landingpage__right,
+.c-section-nine-telematics-landingpage__section-two,
+.c-section-ten-telematics-landingpage__section-two,
+.c-section-eleven-telematics-landingpage__section-two,
+.c-section-twelve-telematics-landingpage__section-two,
+.c-section-thirteen-telematics-landingpage__section-two {
+  background-color: var(--claro-cinza) !important;
+  color: var(--claro-texto) !important;
+}
+.theme--dimmed *, .theme--gray *,
+.c-section-two-blockchains-landingpage__full-width :is(h1, h2, h3, h4, h5, h6, p, li, span, a),
+.c-section-five-blockchains-landingpage__section-two :is(h1, h2, h3, h4, h5, h6, p, li, span, a),
+.c-section-seven-blockchains-landingpage :is(h1, h2, h3, h4, h5, h6, p, li, span, a) {
+  color: var(--claro-texto) !important;
+}
+
+/* Seção dos logos de criptomoedas: sem a foto de fundo, logos em preto */
+.c-section-seven-blockchains-landingpage { background-image: none !important; }
+.c-section-seven-blockchains-landingpage__logo { filter: brightness(0); }
+
+/* Caixas de descrição que aparecem no hover dos gráficos (ex.: Processo) */
+[class*="chart"] .description {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border: 0 !important;
+}
+[class*="chart"] .description * { color: #ffffff !important; }
+/* Risco que liga o círculo à caixa de descrição */
+[class*="chart"] .description::before,
+[class*="chart"] .description:before { background: #000000 !important; border-color: #000000 !important; }
+
+/* ----------------------------------------------------------
+   Cabeçalhos das páginas (.section--hero): sem fotos nem vídeo,
+   fundo branco e títulos pretos
+   ---------------------------------------------------------- */
+#background-video { display: none !important; }
+.section--hero,
+.section--hero.theme--dark {
+  background: var(--claro-fundo) !important;
+  background-image: none !important;
+  color: var(--claro-texto) !important;
+}
+.section--hero::before,
+.section--hero::after {
+  background: none !important;
+  background-image: none !important;
+}
+.section--hero video,
+.section--hero .background,
+.section--hero .picture { display: none !important; }
+.section--hero :is(h1, h2, h3, h4, p, a, span, li, .lead) { color: var(--claro-texto) !important; }
+.section--hero .button--more .label::before,
+.section--hero .button--more .label::after { background: var(--claro-texto) !important; }
+.section--hero .button--more::after { background: #ededed !important; }
+.section--hero { border-bottom: 1px solid var(--claro-linha); }
+
+/* "O que falam de nós" (depoimentos): sem foto de fundo, branco */
+.section--testimonials {
+  background-image: none !important;
+  background-color: var(--claro-fundo) !important;
+}
+/* Caixa da frase do depoimento: cinza padrão */
+.section--testimonials .testimonials,
+.section--testimonials .testimonials::before,
+.section--testimonials .testimonials::after {
+  background-color: var(--claro-cinza) !important;
+  border: 0 !important;
+}
+
+/* Notícias (cards do blog na home): sem foto, branco com texto preto;
+   no hover o card preenche de preto e o texto fica branco */
+.projects-spread-item {
+  background-image: none !important;
+  background-color: var(--claro-fundo) !important;
+  box-shadow: inset 0 0 0 1px var(--claro-linha);
+}
+.projects-spread-item::after {
+  background: #000 !important;
+  opacity: 0 !important;
+}
+.no-touch .projects-spread-item:hover::after { opacity: 1 !important; }
+.projects-spread-item a,
+.projects-spread-item a * { color: var(--claro-texto) !important; transition: color .3s; }
+.projects-spread-item:hover a,
+.projects-spread-item:hover a * { color: #fff !important; }
+
+/* Animações dos cabeçalhos (js/hero-anim.js) */
+.section--hero { position: relative; overflow: hidden; }
+.section--hero > .wrapper { position: relative; z-index: 10; }
+.section--hero .hero-anim {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 50%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+}
+.section--hero.layout--fullpage .hero-anim { width: 58%; }
+.section--hero .hero-anim--grade { width: 100%; opacity: .85; }
+@media (max-width: 767px) {
+  .section--hero .hero-anim,
+  .section--hero.layout--fullpage .hero-anim,
+  .section--hero .hero-anim--grade { width: 100%; opacity: .3; }
+}
+
+/* ----------------------------------------------------------
+   Escala tipográfica inspirada no sparkbit.pl: títulos grandes,
+   mais leves e com letras próximas; texto corrido maior.
+   As fontes continuam as mesmas (Graphik e WeissenhofGrotesk).
+   ---------------------------------------------------------- */
+
+/* Título do cabeçalho de cada página */
+.section--hero h1,
+.section--hero .h1 {
+  font-size: clamp(44px, 7.2vw, 108px) !important;
+  line-height: 1.04 !important;
+  letter-spacing: -0.035em !important;
+  font-weight: 500 !important;
+}
+
+/* Títulos de seção */
+main h1:not(.section--hero h1), main .h1:not(.section--hero .h1),
+main h2, main .h2 {
+  font-size: clamp(34px, 4.6vw, 72px);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+  font-weight: 500;
+}
+main h3, main .h3 {
+  font-size: clamp(24px, 2.6vw, 36px);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  font-weight: 500;
+}
+main h4, main .h4 {
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  font-weight: 500;
+}
+
+/* Texto de abertura (lead) e texto corrido */
+main .lead, main p.lead {
+  font-size: clamp(20px, 2vw, 28px);
+  line-height: 1.4;
+}
+main .wysiwyg-content p, main .wysiwyg-content li,
+main .introduction p:not(.lead), main .section-content p {
+  font-size: clamp(17px, 1.4vw, 20px);
+  line-height: 1.5;
+}
+
+/* Títulos dentro de cards e depoimentos: grandes, mas cabendo no card */
+.projects-spread-item .h2, .projects-spread-item h2, .projects-spread-item h3 {
+  font-size: clamp(24px, 2.4vw, 36px) !important;
+  line-height: 1.12 !important;
+}
+.testimonial .testimonial-content {
+  font-size: clamp(22px, 2.3vw, 31px);
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+}
+
+/* Textos pequenos: no mínimo 14px para manter a leitura */
+.button--more .label { font-size: 16px; }
+footer.footer, footer.footer a { font-size: 14px; }
+
+/* Rótulos de seção ("alianças tecnológicas:", "o que falam de nós:"...): pequenos e em negrito */
+main .section-header .headline {
+  font-size: 14px !important;
+  line-height: 1.3 !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.01em !important;
+  color: var(--claro-texto) !important;
+}
+
+/* ----------------------------------------------------------
+   Revisão geral
+   ---------------------------------------------------------- */
+
+/* Seções escuras fora do cabeçalho (ex.: números em Whitelabel): cinza padrão, texto preto */
+.theme--dark:not(.section--hero) {
+  background-color: var(--claro-cinza) !important;
+  background-image: none !important;
+  color: var(--claro-texto) !important;
+}
+.theme--dark:not(.section--hero) * { color: var(--claro-texto) !important; }
+.theme--dark:not(.section--hero) svg { filter: grayscale(1) invert(1); }
+
+/* Blog: categoria e data dos posts com contraste legível */
+.c-posts__post-header,
+.c-posts__post-header a,
+.c-posts__post-header span { color: #555555 !important; }
+
+/* Chamadas em colunas estreitas (ex.: "Quer receber um contato...?") */
+main .cta h2, main article.cta h2, main .section--cta h2 {
+  font-size: clamp(30px, 3.4vw, 48px);
+  line-height: 1.1;
+}
+
+/* Títulos com a mesma fonte em todas as páginas
+   (Soluções pedia "katarine-web", que não carrega e caía numa fonte genérica) */
+main :is(h1, h2, h3, h4) {
+  font-family: Graphik, Arial, Helvetica, sans-serif !important;
+}
+
+/* ----------------------------------------------------------
+   Sem fotos no conteúdo: onde havia foto, fica branco
+   (as ondas de Soluções foram mantidas a pedido)
+   ---------------------------------------------------------- */
+main .picture,
+main .c-section-five-blockchains-landingpage__right-photo-nrl,
+main .c-section-six-machine-learning-landingpage__image {
+  background-image: none !important;
+  background-color: var(--claro-fundo) !important;
+  box-shadow: inset 0 0 0 1px var(--claro-linha);
+}
+main .picture::before, main .picture::after { background: none !important; }
+
+/* Seções com foto de fundo atrás do texto (Processo, Whitelabel) */
+/* Seção e bloco pontilhado brancos; só a caixa do texto em cinza */
+main .section--feature,
+main .section--feature .block.theme--dark {
+  background-image: none !important;
+  background-color: var(--claro-fundo) !important;
+  box-shadow: none !important;
+}
+main .section--feature .features,
+main .section--feature .feature,
+main .section--feature .feature-content {
+  background-image: none !important;
+  background-color: var(--claro-cinza) !important;
+  box-shadow: none !important;
+}
+main .section--feature .features::before,
+main .section--feature .features::after { background: var(--claro-cinza) !important; }
+
+/* Blog: lista sem miniaturas, só título e texto */
+.c-posts__post-picture,
+.c-posts__post-picture-wrapper,
+.c-posts__post-picture-link,
+main .wp-post-image { display: none !important; }
+
+/* Seção "blog:" da home: fundo branco */
+.section--spread,
+.section--spread.theme--dimmed {
+  background-color: var(--claro-fundo) !important;
+  border-top: 0 !important;
+}
+.section--spread .block.theme--dark { background-color: var(--claro-fundo) !important; }
+
+/* Blocos decorativos com efeito pontilhado: fundo branco, efeito preto */
+.block.theme--dark { background-color: var(--claro-fundo) !important; }
+
+/* Riscos ao fundo dos botões ("saiba mais", setas etc.): sempre cinza,
+   visíveis no fundo branco (antes eram brancos ou azuis) */
+.button::before, .button:before,
+.button--more::before, .button--more:before,
+.button--block::before, .button--block:before,
+.theme--brand .button::before, .theme--dark .button::before, .theme--dimmed .button::before,
+.section--posts-list .posts-list-content .main-categories li::before {
+  background-image: repeating-linear-gradient(-45deg, #bdbdbd 0 1px, transparent 1px 6px) !important;
+  background-size: auto !important;
+}
+
+/* Caixa de descrição do gráfico (Processo): mais larga e com respiro interno */
+.chart--process-a li .description {
+  left: -32px !important;
+  right: auto !important;
+  width: calc(100% + 64px) !important;
+  padding: 16px 20px 18px !important;
+  line-height: 1.45 !important;
+}
+.chart--process-a li .description::before { left: 50% !important; }
+
+/* Contato: a foto do escritório (.map) continua visível, a pedido */
+
+/* Vagas (Carreira): a caixa da vaga cresce com o texto em vez de cortar */
+.box.theme--dimmed .argumenter .box.layout--square::before { display: none !important; }
+.box.theme--dimmed .argumenter .box.layout--square .content {
+  position: relative !important;
+  top: auto; left: auto; right: auto; bottom: auto;
+}
+
+/* ----------------------------------------------------------
+   Todos os botões no padrão do "saiba mais":
+   riscos cinza ao fundo, texto preto 16px, hover cinza-claro
+   ---------------------------------------------------------- */
+.button, .button--block, .button--more {
+  color: var(--claro-texto) !important;
+  font-size: 16px !important;
+  background-color: transparent !important;
+  border: 0 !important;
+}
+.button .label, .button--block .label, .button--more .label { font-size: 16px !important; color: var(--claro-texto) !important; }
+.button::after, .button--block::after, .button--more::after,
+.theme--brand .button::after, .theme--dark .button::after, .theme--dimmed .button::after { background: #ededed !important; }
+.no-touch .button:hover, .no-touch .button--block:hover, .no-touch .button--more:hover,
+.no-touch .button:hover .label, .no-touch .button--block:hover .label, .no-touch .button--more:hover .label,
+.no-touch .theme--brand .button:hover, .no-touch .theme--dark .button:hover, .no-touch .theme--dimmed .button:hover {
+  color: var(--claro-texto) !important;
+}
+
+/* "+" à direita, igual ao "saiba mais", nos botões soltos ("enviar" do Contato, "eu quero!") */
+.button.has-hover .label,
+.button--block .label { position: relative; padding-right: 80px !important; }
+.button.has-hover .label::before,
+.button--block .label::before {
+  content: ''; display: block; position: absolute; top: 50%; right: 20px;
+  width: 16px; height: 2px; margin-top: -1px; background: var(--claro-texto) !important;
+}
+.button.has-hover .label::after,
+.button--block .label::after {
+  content: ''; display: block; position: absolute; top: 50%; right: 27px;
+  width: 2px; height: 16px; margin-top: -8px; background: var(--claro-texto) !important;
+}
+
+/* Busca do blog: abre dentro da barra de categorias (abaixo do cabeçalho fixo) */
+.c-blog-header__search-form { height: 100% !important; z-index: 20 !important; }
+.c-blog-header__search-input {
+  font-family: Graphik, Arial, Helvetica, sans-serif;
+  font-size: 22px !important;
+  letter-spacing: -0.01em;
+  width: 100%;
+  border-bottom: 1px solid #000 !important;
+}
+.c-blog-header__search-btn svg { width: 22px !important; height: 22px !important; }
+.c-blog-header__search-input::placeholder { color: #8a8a8a; }
+
+/* Página do post: sem a faixa escura (degradê que ficava sobre a foto) e título preto */
+.c-post__picture::before,
+.c-post__picture::after { background: none !important; background-image: none !important; }
+.c-post__picture-wrapper, .c-post__picture { background-color: var(--claro-fundo) !important; }
+.c-post__title, .c-post__title h1, .c-post__title * { color: var(--claro-texto) !important; }
+
+/* "eu quero!" (vagas): numa linha só, com a mesma altura do "saiba mais" */
+.button--block {
+  display: inline-block !important;
+  width: auto !important;
+  white-space: nowrap !important;
+}
+
+/* "Veja também" (página do post): sem imagem, título grande ocupando o quadro */
+.post-link .picture, .post-link figure, .post-link img { display: none !important; }
+.post-link { box-shadow: inset 0 0 0 1px var(--claro-linha); }
+.post-link .post-link-content {
+  padding: 28px !important;
+  justify-content: flex-start !important;
+  background-color: var(--claro-fundo);
+  transition: background-color .3s, color .3s;
+}
+.post-link .post-link-content .title,
+.post-link .post-link-content h2 {
+  font-size: clamp(20px, 2vw, 30px) !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.02em !important;
+  font-weight: 500 !important;
+  color: var(--claro-texto) !important;
+}
+.no-touch .post-link:hover .post-link-content { background-color: #000 !important; }
+.no-touch .post-link:hover .post-link-content,
+.no-touch .post-link:hover .post-link-content * { color: #fff !important; }
+
+/* Blog: lupa e campo de busca removidos (a pedido) */
+#blog-header-search-trigger,
+#blog-header-search,
+.c-blog-header__search-trigger,
+.c-blog-header__search-form { display: none !important; }
+
+/* ----------------------------------------------------------
+   Menu do celular (até 767px) no estilo da referência:
+   tela cheia preta, itens grandes empilhados, pílula de contato
+   e links pequenos no rodapé. No computador nada muda.
+   ---------------------------------------------------------- */
+.nav-mobile-extra { display: none; }
+
+@media (max-width: 767px) {
+  /* Fechado: logo à esquerda, botão de menu à direita */
+  header.header .logo { position: absolute !important; left: 15px !important; right: auto !important; top: 19px; }
+  header.header .burger { left: auto !important; right: 0 !important; }
+
+  /* Aberto: cabeçalho preto, logo e botão em branco */
+  body.menu-visible header.header { background: #000 !important; }
+  body.menu-visible header.header .logo svg .cls-1 { fill: #fff !important; }
+  body.menu-visible header.header .burger::before,
+  body.menu-visible header.header .burger::after,
+  body.menu-visible header.header .burger span,
+  body.menu-visible header.header .burger span::before,
+  body.menu-visible header.header .burger span::after { background: #fff !important; }
+
+  /* Painel do menu: tela inteira */
+  header.header nav.nav--main {
+    position: fixed !important;
+    top: 0 !important; left: 0 !important; right: 0 !important; bottom: 0 !important;
+    height: 100vh !important; height: 100dvh !important;
+    width: auto !important;
+    transform: none !important;
+    background: #000 !important;
+    padding: 110px 24px 32px !important;
+    overflow-y: auto;
+    display: flex !important;
+    flex-direction: column;
+    opacity: 0 !important; visibility: hidden !important; pointer-events: none;
+    transition: opacity .3s ease, visibility .3s ease;
+    z-index: 1;
+  }
+  body.menu-visible header.header nav.nav--main { opacity: 1 !important; visibility: visible !important; pointer-events: auto; }
+  body.menu-visible header.header .wrapper::before { background: #000 !important; }
+
+  header.header nav.nav--main .menu-container,
+  header.header nav.nav--main .menu { display: block !important; height: auto !important; background: transparent !important; text-align: left !important; padding: 0 !important; margin: 0 !important; }
+  header.header nav.nav--main .menu-item {
+    display: block !important; float: none !important; width: auto !important; height: auto !important;
+    box-shadow: none !important; border: 0 !important; text-align: left !important; margin: 0 0 6px !important;
+  }
+  header.header nav.nav--main .menu-item::after,
+  header.header nav.nav--main .menu-item::before { display: none !important; }
+  body header.header nav.nav--main .menu-item a {
+    display: block !important;
+    text-align: left !important;
+    padding: 6px 0 !important;
+    font-family: Graphik, Arial, Helvetica, sans-serif !important;
+    font-size: 30px !important; line-height: 1.1 !important; font-weight: 500 !important;
+    text-transform: uppercase !important; letter-spacing: -0.01em !important;
+    color: #a6a6a6 !important;
+    transition: color .2s;
+  }
+  body header.header nav.nav--main .menu-item a:hover,
+  body header.header nav.nav--main .menu-item a:active,
+  body header.header nav.nav--main .menu-item.current-menu-item a { color: #fff !important; }
+
+  /* Pílula "Fale conosco" e links do rodapé do menu */
+  header.header .nav-mobile-extra { display: block; margin-top: 40px; }
+  body header.header .nav-mobile-extra__cta {
+    display: inline-block; padding: 10px 22px; border: 1px solid #fff; border-radius: 999px;
+    color: #fff !important; font-size: 18px; font-family: Graphik, Arial, Helvetica, sans-serif;
+  }
+  body header.header .nav-mobile-extra__cta span { color: #fff !important; margin-left: 6px; }
+  header.header .nav-mobile-extra__links {
+    list-style: none; margin: 48px 0 0; padding: 0;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 14px 16px;
+  }
+  header.header .nav-mobile-extra__links li {
+    display: block !important; float: none !important; width: auto !important; height: auto !important;
+    box-shadow: none !important; border: 0 !important; padding: 0 !important; margin: 0 !important; text-align: left !important;
+  }
+  header.header .nav-mobile-extra__links li::before,
+  header.header .nav-mobile-extra__links li::after { display: none !important; }
+  body header.header .nav-mobile-extra__links a {
+    display: block !important; text-align: left !important; padding: 0 !important; line-height: 1.4 !important;
+    color: #a6a6a6 !important; font-size: 12px; font-weight: 700;
+    text-transform: uppercase; letter-spacing: .04em;
+  }
+  body header.header .nav-mobile-extra__links a:hover { color: #fff !important; }
+}

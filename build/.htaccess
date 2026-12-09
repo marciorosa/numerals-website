@@ -1,0 +1,36 @@
+# Build v2 — PHP 8.3 no Hostinger (LiteSpeed).
+# Se o hPanel já estiver em PHP 8.3 para este domínio, este bloco pode ser removido.
+<FilesMatch "\.(php)$">
+    SetHandler application/x-lsphp83
+</FilesMatch>
+
+Options -Indexes
+DirectoryIndex index.php
+AddDefaultCharset UTF-8
+
+# Arquivos internos nunca são servidos
+RedirectMatch 404 ^/?(app|migrations|tests)(/|$)
+<FilesMatch "(^\.|\.(env|sql|md|log|ini|lock|json)$|^composer\.)">
+    Require all denied
+</FilesMatch>
+<Files "manifest.json">
+    Require all granted
+</Files>
+
+RewriteEngine On
+# Força HTTPS
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Cache dos arquivos estáticos (o HTML recebe ?v= com a data do arquivo)
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 30 days"
+    ExpiresByType application/javascript "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType image/png "access plus 30 days"
+</IfModule>
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/css application/javascript application/json image/svg+xml
+</IfModule>

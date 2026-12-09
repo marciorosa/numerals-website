@@ -1,0 +1,4614 @@
+@font-face {
+	font-family: 'WeissenhofGrotesk';
+	src: url("../fonts/WeissenhofGrotesk/31A37D_2_0.eot");
+	src: url("../fonts/WeissenhofGrotesk/31A37D_2_0.eot?#iefix") format("embedded-opentype"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.woff2") format("woff2"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.woff") format("woff"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.ttf") format("truetype");
+	font-weight: normal;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'WeissenhofGrotesk';
+	src: url("../fonts/WeissenhofGrotesk/31A37D_0_0.eot");
+	src: url("../fonts/WeissenhofGrotesk/31A37D_0_0.eot?#iefix") format("embedded-opentype"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.woff2") format("woff2"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.woff") format("woff"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.ttf") format("truetype");
+	font-weight: normal;
+	font-style: italic
+}
+
+@font-face {
+	font-family: 'WeissenhofGrotesk';
+	src: url("../fonts/WeissenhofGrotesk/31A37D_1_0.eot");
+	src: url("../fonts/WeissenhofGrotesk/31A37D_1_0.eot?#iefix") format("embedded-opentype"), url("../fonts/WeissenhofGrotesk/31A37D_1_0.woff2") format("woff2"), url("../fonts/WeissenhofGrotesk/31A37D_1_0.woff") format("woff"), url("../fonts/WeissenhofGrotesk/31A37D_1_0.ttf") format("truetype");
+	font-weight: bold;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'WeissenhofGrotesk';
+	src: url("../fonts/WeissenhofGrotesk/31A37D_2_0.eot");
+	src: url("../fonts/WeissenhofGrotesk/31A37D_2_0.eot?#iefix") format("embedded-opentype"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.woff2") format("woff2"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.woff") format("woff"), url("../fonts/WeissenhofGrotesk/31A37D_2_0.ttf") format("truetype");
+	font-weight: 300;
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'WeissenhofGrotesk';
+	src: url("../fonts/WeissenhofGrotesk/31A37D_0_0.eot");
+	src: url("../fonts/WeissenhofGrotesk/31A37D_0_0.eot?#iefix") format("embedded-opentype"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.woff2") format("woff2"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.woff") format("woff"), url("../fonts/WeissenhofGrotesk/31A37D_0_0.ttf") format("truetype");
+	font-weight: 300;
+	font-style: italic
+}
+
+html {
+	-webkit-box-sizing: border-box;
+	-moz-box-sizing: border-box;
+	box-sizing: border-box
+}
+
+*,
+*:before,
+*:after {
+	-webkit-box-sizing: inherit;
+	-moz-box-sizing: inherit;
+	box-sizing: inherit
+}
+
+
+/*! normalize.css v5.0.0 | MIT License | github.com/necolas/normalize.css */
+
+html {
+	font-family: "WeissenhofGrotesk", sans-serif;
+	line-height: 1.15;
+	-ms-text-size-adjust: 100%;
+	-webkit-text-size-adjust: 100%
+}
+
+body {
+	margin: 0
+}
+
+article,
+aside,
+footer,
+header,
+nav,
+section {
+	display: block
+}
+
+h1 {
+	font-size: 2em;
+	margin: 0.67em 0
+}
+
+figcaption,
+figure,
+main {
+	display: block
+}
+
+figure {
+	margin: 1em 40px
+}
+
+hr {
+	box-sizing: content-box;
+	height: 0;
+	overflow: visible
+}
+
+pre {
+	font-family: monospace, monospace;
+	font-size: 1em
+}
+
+a {
+	background-color: transparent;
+	-webkit-text-decoration-skip: objects
+}
+
+a:active,
+a:hover,
+a:focus,
+button:active,
+button:hover button:focus {
+	outline: 0
+}
+
+abbr[title] {
+	border-bottom: none;
+	text-decoration: underline;
+	text-decoration: underline dotted
+}
+
+b,
+strong {
+	font-weight: inherit
+}
+
+b,
+strong {
+	font-weight: bolder
+}
+
+code,
+kbd,
+samp {
+	font-family: monospace, monospace;
+	font-size: 1em
+}
+
+dfn {
+	font-style: italic
+}
+
+mark {
+	background-color: #ff0;
+	color: #000
+}
+
+small {
+	font-size: 80%
+}
+
+sub,
+sup {
+	font-size: 75%;
+	line-height: 0;
+	position: relative;
+	vertical-align: baseline
+}
+
+sub {
+	bottom: -0.25em
+}
+
+sup {
+	top: -0.5em
+}
+
+audio,
+video {
+	display: inline-block
+}
+
+audio:not([controls]) {
+	display: none;
+	height: 0
+}
+
+img {
+	border-style: none
+}
+
+svg:not(:root) {
+	overflow: hidden
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+	font-family: sans-serif;
+	font-size: 100%;
+	line-height: 1.15;
+	margin: 0
+}
+
+button,
+input {
+	overflow: visible
+}
+
+button,
+select {
+	text-transform: none
+}
+
+button,
+html [type="button"],
+[type="reset"],
+[type="submit"] {
+	-webkit-appearance: button
+}
+
+button::-moz-focus-inner,
+[type="button"]::-moz-focus-inner,
+[type="reset"]::-moz-focus-inner,
+[type="submit"]::-moz-focus-inner {
+	border-style: none;
+	padding: 0
+}
+
+button:-moz-focusring,
+[type="button"]:-moz-focusring,
+[type="reset"]:-moz-focusring,
+[type="submit"]:-moz-focusring {
+	outline: 1px dotted ButtonText
+}
+
+fieldset {
+	border: 1px solid #c0c0c0;
+	margin: 0 2px;
+	padding: 0.35em 0.625em 0.75em
+}
+
+legend {
+	box-sizing: border-box;
+	color: inherit;
+	display: table;
+	max-width: 100%;
+	padding: 0;
+	white-space: normal
+}
+
+progress {
+	display: inline-block;
+	vertical-align: baseline
+}
+
+textarea {
+	overflow: auto
+}
+
+label {
+	cursor: pointer
+}
+
+[type="checkbox"],
+[type="radio"] {
+	box-sizing: border-box;
+	padding: 0
+}
+
+[type="number"]::-webkit-inner-spin-button,
+[type="number"]::-webkit-outer-spin-button {
+	height: auto
+}
+
+[type="search"] {
+	-webkit-appearance: textfield;
+	outline-offset: -2px
+}
+
+[type="search"]::-webkit-search-cancel-button,
+[type="search"]::-webkit-search-decoration {
+	-webkit-appearance: none
+}
+
+::-webkit-file-upload-button {
+	-webkit-appearance: button;
+	font: inherit
+}
+
+details,
+menu {
+	display: block
+}
+
+summary {
+	display: list-item
+}
+
+canvas {
+	display: inline-block
+}
+
+template {
+	display: none
+}
+
+[hidden] {
+	display: none
+}
+
+p {
+	line-height: 1.5
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+dl,
+dd,
+ol,
+ul,
+form,
+fieldset,
+legend,
+figure,
+table,
+th,
+td,
+caption,
+hr {
+	margin: 0;
+	padding: 0
+}
+
+li>ul,
+li>ol {
+	margin-bottom: 0
+}
+
+table {
+	border-collapse: collapse;
+	border-spacing: 0
+}
+
+td,
+th {
+	padding: 0
+}
+
+ul {
+	list-style: none;
+	margin: 0
+}
+
+button,
+input,
+optgroup,
+select,
+textarea {
+	font-family: "WeissenhofGrotesk", sans-serif
+}
+
+p {
+	font-size: 24px
+}
+
+h1 {
+	font-size: 58px;
+	margin-bottom: 30px;
+	line-height: 1.2
+}
+
+@media (max-width: 46.24em) {
+	h1 {
+		font-size: 46px
+	}
+}
+
+h2 {
+	font-size: 52px
+}
+
+h3 {
+	font-size: 46px
+}
+
+h4 {
+	font-size: 32px
+}
+
+h5 {
+	font-size: 24px;
+	font-weight: normal
+}
+
+h1,
+h2,
+h3 {
+	font-family: "katarine-web", sans-serif
+}
+
+.o-btn {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	vertical-align: middle;
+	text-align: center;
+	margin: 0;
+	cursor: pointer;
+	color: #fff;
+	line-height: 1.5;
+	padding: 0 70px 0 20px;
+	font-size: 24px;
+	text-decoration: none;
+	background: none;
+	outline: 0;
+	letter-spacing: 1px;
+	border: none;
+	overflow: hidden;
+	height: 42px;
+	width: fit-content;
+	width: -moz-fit-content
+}
+
+@media (max-width: 46.24em) {
+	.o-btn {
+		font-size: 22px
+	}
+}
+
+.o-btn__revers {
+	position: relative;
+	background-color: transparent;
+	z-index: 1;
+	transition: all 500ms ease
+}
+
+.o-btn__revers:before {
+	content: "";
+	display: block;
+	position: absolute;
+	background-image: url("../img/btn-lines.svg");
+	background-repeat: no-repeat;
+	width: 639px;
+	height: 42px;
+	opacity: 0.4;
+	left: 0;
+	top: 0;
+	z-index: -1
+}
+
+.o-btn__revers:after {
+	content: "";
+	display: block;
+	position: absolute;
+	background-image: url("../img/btn-hover-mask.svg");
+	background-repeat: no-repeat;
+	transition: all 500ms ease;
+	width: 1049px;
+	height: 200px;
+	left: -960px;
+	top: -88px;
+	z-index: -1
+}
+
+.o-btn__revers:hover {
+	color: #000000
+}
+
+.o-btn__revers:hover:after {
+	left: -120px;
+	top: -88px
+}
+
+.o-btn__plus {
+	position: absolute;
+	right: 10px;
+	top: 5px
+}
+
+.o-wrapper {
+	margin: 0 auto;
+	max-width: 1330px
+}
+
+.o-wrapper--relative {
+	position: relative
+}
+
+@media (min-width: 83.125em) and (max-width: 104.99em) {
+	.o-wrapper {
+		margin: 0 10%
+	}
+}
+
+@media (max-width: 83.115em) {
+	.o-wrapper {
+		margin: 0 5%
+	}
+}
+
+@media (max-width: 46.24em) {
+	.o-wrapper {
+		margin: 0 auto
+	}
+}
+
+.o-sparks {
+	height: inherit
+}
+
+.o-form__input {
+	background-color: transparent;
+	border: 1px solid #fff;
+	outline: 0;
+	height: 48px;
+	padding-left: 10px;
+	padding-right: 10px;
+	width: 100%;
+	font-size: 24px;
+	color: #fff;
+	padding-top: 3px
+}
+
+.o-form__btn {
+	margin-top: 20px
+}
+
+::-webkit-input-placeholder {
+	color: rgba(255, 255, 255, 0.5)
+}
+
+::-moz-placeholder {
+	color: rgba(255, 255, 255, 0.5)
+}
+
+:-ms-input-placeholder {
+	color: rgba(255, 255, 255, 0.5)
+}
+
+:-moz-placeholder {
+	color: rgba(255, 255, 255, 0.5)
+}
+
+.o-tooltip__country {
+	position: fixed;
+	z-index: 10000;
+	padding: 10px 25px;
+	background-color: rgba(255, 255, 255, 0.8);
+	border-top: 1px solid #30333E;
+	font-size: 18px;
+	text-align: center;
+	transition: all 300ms ease;
+	opacity: 0;
+	height: 80px
+}
+
+.o-tooltip__country--show {
+	opacity: 1
+}
+
+.o-tooltip__country-line {
+	content: "";
+	display: block;
+	background-color: #30333E;
+	width: 1px;
+	height: 75px;
+	position: absolute;
+	left: 50%;
+	bottom: 80px
+}
+
+.o-tooltip__country-name {
+	font-weight: bold;
+	font-size: 24px
+}
+
+.c-navbar {
+	height: 94px;
+	background-color: #000000;
+	position: relative
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar {
+		height: 60px;
+		position: fixed;
+		left: 0;
+		right: 0;
+		width: 100%;
+		z-index: 102
+	}
+	.c-navbar:before {
+		position: absolute;
+		content: "";
+		width: 100%;
+		height: 100%;
+		left: 0;
+		top: 0;
+		background-color: #000000;
+		z-index: 101
+	}
+}
+
+@media (min-width: 46.25em) and (max-width: 63.9275em) {
+	.c-navbar {
+		height: 80px
+	}
+}
+
+.c-navbar__wrapper-navbar {
+	display: flex;
+	justify-content: space-between;
+	position: relative;
+	height: inherit
+}
+
+.c-navbar__wrapper-menu {
+	width: 75%
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__wrapper-menu {
+		width: 100%;
+		position: absolute;
+		display: block;
+		left: 0;
+		right: 0;
+		top: 60px;
+		z-index: 100;
+		background-color: #000000;
+		transition: all 300ms ease;
+		transform: translateY(-200px);
+		visibility: hidden
+	}
+	.c-navbar--show-mobile-menu .c-navbar__wrapper-menu {
+		transform: translateY(0);
+		visibility: visible
+	}
+}
+
+@media (min-width: 46.25em) and (max-width: 63.9275em) {
+	.c-navbar__wrapper-menu {
+		top: 80px
+	}
+	.c-navbar__wrapper-menu::before {
+		content: "";
+		display: block;
+		width: 200%;
+		height: 100%;
+		background-color: #000000;
+		position: absolute;
+		left: -50%;
+		top: 0
+	}
+}
+
+.c-navbar__trigger-mobile {
+	display: none;
+	cursor: pointer;
+	position: absolute;
+	bottom: 10px;
+	z-index: 101;
+	width: 20px;
+	height: 15px;
+	left: 15px
+}
+
+.c-navbar__trigger-mobile:before {
+	display: block;
+	content: "";
+	width: 20px;
+	height: 15px;
+	position: absolute;
+	left: 0;
+	top: 0
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__trigger-mobile {
+		display: block
+	}
+}
+
+.c-navbar__trigger-mobile-hamburger-line {
+	width: 20px;
+	height: 1px;
+	display: block;
+	background-color: #fff;
+	position: absolute;
+	top: 0;
+	transition: all 300ms ease;
+	transition-delay: 300ms
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-hamburger-line {
+	width: 0
+}
+
+.c-navbar__trigger-mobile-hamburger-line:nth-child(1) {
+	position: absolute;
+	top: 0
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-hamburger-line:nth-child(1) {
+	width: 0;
+	transition-delay: 100ms
+}
+
+.c-navbar__trigger-mobile-hamburger-line:nth-child(2) {
+	position: absolute;
+	top: 6.5px
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-hamburger-line:nth-child(2) {
+	width: 0;
+	transition-delay: 200ms
+}
+
+.c-navbar__trigger-mobile-hamburger-line:nth-child(3) {
+	position: absolute;
+	top: 14px
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-hamburger-line:nth-child(3) {
+	width: 0;
+	transition-delay: 300ms
+}
+
+.c-navbar__wrapper-cross {
+	transform: rotate(45deg);
+	display: block;
+	position: absolute;
+	bottom: -5px;
+	left: -5px;
+	width: 100%;
+	height: 100%
+}
+
+.c-navbar__trigger-mobile-cross-line {
+	width: 20px;
+	height: 1px;
+	display: block;
+	background-color: #fff;
+	position: absolute;
+	top: 0;
+	transition: all 300ms ease;
+	transform-origin: 50% 50%
+}
+
+.c-navbar__trigger-mobile-cross-line:nth-child(1) {
+	transform: rotate(180deg) scale(0)
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-cross-line:nth-child(1) {
+	transition-delay: 400ms;
+	transform: rotate(180deg) scale(1)
+}
+
+.c-navbar__trigger-mobile-cross-line:nth-child(2) {
+	transform: rotate(90deg) scale(0)
+}
+
+.c-navbar--show-mobile-menu .c-navbar__trigger-mobile-cross-line:nth-child(2) {
+	transition-delay: 600ms;
+	transform: rotate(90deg) scale(1)
+}
+
+.c-navbar__menu {
+	display: flex;
+	padding-top: 44px;
+	width: 100%
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__menu {
+		flex-wrap: wrap;
+		padding-top: unset;
+		opacity: 0;
+		transition: all 300ms ease
+	}
+	.c-navbar--show-mobile-menu .c-navbar__menu {
+		opacity: 1;
+		transition-delay: 200ms
+	}
+}
+
+.c-navbar__menu-item {
+	width: calc(100% / 9)
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__menu-item {
+		width: 50%
+	}
+	.c-navbar__menu-item:last-child {
+		width: 100%
+	}
+}
+
+@media (max-width: 63.9275em) and (min-width: 46.25em) and (max-width: 63.9275em) {
+	.c-navbar__menu-item:last-child {
+		width: unset
+	}
+}
+
+@media (min-width: 46.25em) and (max-width: 63.9275em) {
+	.c-navbar__menu-item {
+		width: unset;
+		flex: 1 0 0
+	}
+}
+
+.c-navbar__menu-item-link {
+	color: #fff;
+	text-decoration: none;
+	height: 50px;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	transition: all 300ms ease;
+	width: 100%;
+	border-right: 1px solid rgba(217, 217, 214, 0.2);
+	text-transform: lowercase;
+	position: relative;
+	z-index: 1;
+	overflow: hidden
+}
+
+.c-navbar__menu-item:nth-child(3n) .c-navbar__menu-item-link {
+	border-right: unset
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__menu-item-link {
+		width: 100%;
+		font-size: 16px;
+		border-top: 1px solid rgba(255, 255, 255, 0.2)
+	}
+	.c-navbar__menu-item:nth-child(3n) .c-navbar__menu-item-link {
+		border-right: 1px solid rgba(217, 217, 214, 0.2)
+	}
+}
+
+@media (min-width: 46.25em) and (max-width: 63.9275em) {
+	.c-navbar__menu-item:first-child .c-navbar__menu-item-link {
+		border-left: 1px solid rgba(217, 217, 214, 0.2)
+	}
+}
+
+.c-navbar__menu-item-link:after {
+	content: "";
+	display: block;
+	position: absolute;
+	background-image: url("../img/btn-hover-mask.svg");
+	background-repeat: no-repeat;
+	transition: all 500ms ease;
+	width: 1049px;
+	height: 200px;
+	left: -960px;
+	top: -88px;
+	z-index: -1
+}
+
+.c-navbar__menu-item-link:hover {
+	color: #000000
+}
+
+.c-navbar__menu-item-link:hover:after {
+	left: -120px;
+	top: -88px
+}
+
+.c-navbar__logo-img {
+	width: 142px;
+	height: 54px
+}
+
+@media (max-width: 46.24em) {
+	.c-navbar__logo-img {
+		width: 113px;
+		height: 43px
+	}
+}
+
+.c-navbar__logo-link {
+	display: flex;
+	margin-right: 35px;
+	margin-top: 20px;
+	display: flex;
+	margin-left: auto;
+	transition: all 300ms ease;
+	z-index: 101
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__logo-link {
+		margin-top: 20px;
+		margin-right: 12.5px
+	}
+}
+
+@media (max-width: 46.24em) {
+	.c-navbar__logo-link {
+		margin-top: 10px
+	}
+}
+
+.c-navbar__wrapper-language-version {
+	position: absolute;
+	left: 100%;
+	bottom: 0;
+	z-index: 101
+}
+
+@media (max-width: 63.9275em) {
+	.c-navbar__wrapper-language-version {
+		right: 0;
+		left: unset;
+		margin-top: auto;
+		position: relative
+	}
+}
+
+.c-navbar__language-version-item:first-child a {
+	border-bottom: 1px solid rgba(217, 217, 214, 0.2);
+	margin-bottom: 4px;
+	padding-bottom: 4px
+}
+
+.c-navbar__language-version-link {
+	text-decoration: none;
+	color: #fff;
+	text-align: center;
+	min-width: 20px;
+	font-size: 14px;
+	display: flex;
+	justify-content: center
+}
+
+.c-top-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	min-height: 650px
+}
+
+.c-top-photo__wrapper {
+	position: relative;
+	min-height: inherit
+}
+
+.c-top-photo--blockchains {
+	background-image: url("../img/blockchains-main-photo.jpg")
+}
+
+.c-top-photo--machine-learning {
+	background-image: url("../img/machine-learning-main-photo.jpg")
+}
+
+.c-top-photo--telematics {
+	background-image: url("../img/telematics-main-photo.jpg")
+}
+
+.c-top-photo__headline {
+	color: #fff;
+	font-size: 58px;
+	position: absolute;
+	bottom: 70px;
+	right: 0;
+	margin-right: 25px;
+	margin-left: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-top-photo__headline {
+		font-size: 46px
+	}
+}
+
+.c-top-photo__description {
+	color: #fff;
+	font-size: 24px
+}
+
+.c-lines {
+	position: fixed;
+	left: 0;
+	top: 0;
+	right: 0;
+	pointer-events: none;
+	z-index: 100
+}
+
+@media (max-width: 63.9275em) {
+	.c-lines {
+		display: none
+	}
+}
+
+.c-lines__wrapper {
+	position: relative
+}
+
+.c-lines__line {
+	width: 1px;
+	height: 150vh;
+	position: absolute;
+	top: 0;
+	bottom: 0;
+	background: rgba(217, 217, 214, 0.2)
+}
+
+.c-lines__line:first-child {
+	left: 0
+}
+
+.c-lines__line:nth-child(2) {
+	left: 25%;
+	margin-left: -0.5px
+}
+
+.c-lines__line:nth-child(3) {
+	left: 50%;
+	margin-left: -0.5px
+}
+
+.c-lines__line:nth-child(4) {
+	left: 75%;
+	margin-left: -0.5px
+}
+
+.c-lines__line:nth-child(5) {
+	left: 100%;
+	margin-left: -0.5px
+}
+
+.c-section-one-blockchains-landingpage {
+	position: relative
+}
+
+.c-section-one-blockchains-landingpage__sparks {
+	width: 1200px;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	right: 50%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-blockchains-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-one-blockchains-landingpage__wrapper {
+	margin-left: 50%;
+	color: #000000;
+	padding: 120px 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-blockchains-landingpage__wrapper {
+		margin-right: unset;
+		margin-left: unset;
+		padding-top: 80px;
+		padding-bottom: 80px
+	}
+}
+
+.c-section-two-blockchains-landingpage__full-width {
+	position: relative;
+	background-color: #30333E;
+	color: #fff
+}
+
+.c-section-two-blockchains-landingpage__image {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/campbell-boulanger.jpg");
+	position: absolute;
+	height: 100%;
+	left: 50%;
+	right: 0
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-blockchains-landingpage__image {
+		position: relative;
+		height: 400px;
+		left: 0
+	}
+}
+
+.c-section-two-blockchains-landingpage__text-column {
+	color: #fff;
+	padding: 140px 25px 120px;
+	margin-right: 50%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-blockchains-landingpage__text-column {
+		margin-right: unset
+	}
+}
+
+.c-section-two-blockchains-landingpage__headline {
+	line-height: 1
+}
+
+.c-section-three-blockchains-landingpage__headline {
+	padding: 80px 25px 25px 25px;
+	color: #000000
+}
+
+.c-section-three-blockchains-landingpage__wrapper {
+	display: flex;
+	margin-bottom: 80px
+}
+
+.c-section-three-blockchains-landingpage__left {
+	width: 25%;
+	margin-top: 25px;
+	margin-bottom: 25px;
+	position: relative;
+	display: flex;
+	justify-content: center
+}
+
+.c-section-three-blockchains-landingpage__left svg {
+	height: 1100px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-blockchains-landingpage__left {
+		display: none
+	}
+}
+
+.c-section-three-blockchains-landingpage__right {
+	width: 75%;
+	padding: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-blockchains-landingpage__right {
+		width: 100%
+	}
+}
+
+.c-section-three-blockchains-landingpage__paragraph {
+	height: 220px;
+	display: flex;
+	align-items: center
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-blockchains-landingpage__paragraph {
+		height: auto;
+		margin-bottom: 25px
+	}
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts {
+	color: #000000;
+	font-size: 24px;
+	position: absolute;
+	display: flex;
+	justify-content: center;
+	text-align: center;
+	align-items: center;
+	padding: 0 20px
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts--1 {
+	height: calc(100% / 5);
+	width: 220px;
+	top: calc(100% / 5 * 0)
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__inphographic-our-services-texts--1 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts--2 {
+	height: calc(100% / 5);
+	width: 220px;
+	top: calc(100% / 5 * 1)
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__inphographic-our-services-texts--2 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts--3 {
+	height: calc(100% / 5);
+	width: 220px;
+	top: calc(100% / 5 * 2)
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__inphographic-our-services-texts--3 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts--4 {
+	height: calc(100% / 5);
+	width: 220px;
+	top: calc(100% / 5 * 3)
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__inphographic-our-services-texts--4 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-three-blockchains-landingpage__inphographic-our-services-texts--5 {
+	height: calc(100% / 5);
+	width: 220px;
+	top: calc(100% / 5 * 4)
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__inphographic-our-services-texts--5 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #our-services-ellipse-1 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__paragraph:nth-child(1) {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #our-services-ellipse-2 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__paragraph:nth-child(2) {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #our-services-ellipse-3 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__paragraph:nth-child(3) {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #our-services-ellipse-4 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__paragraph:nth-child(4) {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #our-services-ellipse-5 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-three-blockchains-landingpage__paragraph:nth-child(5) {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@keyframes inphographicOurServices {
+	0% {
+		opacity: 0;
+		transform: translateX(-400px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+.c-section-four-blockchains-landingpage {
+	color: #fff
+}
+
+.c-section-four-blockchains-landingpage__wrapper {
+	position: relative
+}
+
+.c-section-four-blockchains-landingpage__sparks {
+	width: 1200px;
+	height: calc(100% + 10px * 15 - 10px * 4);
+	position: absolute;
+	top: 0;
+	right: calc(75% + 10px);
+	overflow: hidden
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-blockchains-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-four-blockchains-landingpage__section-one {
+	background-color: #000000
+}
+
+.c-section-four-blockchains-landingpage__section-two {
+	background-color: #30333E
+}
+
+.c-section-four-blockchains-landingpage__headline-section-one {
+	padding: 120px 25px 200px 25%;
+	margin-bottom: unset
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-blockchains-landingpage__headline-section-one {
+		padding: 120px 25px 120px 25px
+	}
+}
+
+.c-section-four-blockchains-landingpage__headline-section-two {
+	padding: 150px 75% 80px 25px;
+	margin-bottom: unset;
+	text-align: right
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-blockchains-landingpage__headline-section-two {
+		text-align: left;
+		padding: 120px 25px
+	}
+}
+
+.c-section-five-blockchains-landingpage {
+	position: relative
+}
+
+.c-section-five-blockchains-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-five-blockchains-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-five-blockchains-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/investment-fund-management-photo.png");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+.c-section-five-blockchains-landingpage__right-photo-nrl {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/investment-nrl-management-photo.png");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-five-blockchains-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-five-blockchains-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-five-blockchains-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-five-blockchains-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-five-blockchains-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-five-blockchains-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-five-blockchains-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-five-blockchains-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-five-blockchains-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-five-blockchains-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-five-blockchains-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-five-blockchains-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-five-blockchains-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-five-blockchains-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-six-blockchains-landingpage {
+	padding-top: 80px;
+	padding-bottom: 100px
+}
+
+.c-section-six-blockchains-landingpage__healine {
+	color: #000000;
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+.c-section-six-blockchains-landingpage__section {
+	padding-left: 25px;
+	padding-right: 25px;
+	margin-right: 25%;
+	margin-top: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-six-blockchains-landingpage__section {
+		margin-right: unset
+	}
+}
+
+.c-section-six-blockchains-landingpage__section--left-margin {
+	margin-left: 25%;
+	margin-right: unset
+}
+
+@media (max-width: 83.115em) {
+	.c-section-six-blockchains-landingpage__section--left-margin {
+		margin-left: unset
+	}
+}
+
+.c-section-six-blockchains-landingpage__logo {
+	display: block;
+	height: 160px;
+	margin-bottom: 25px
+}
+
+.c-section-seven-blockchains-landingpage {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/andre-francois.jpg");
+	height: 224px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-blockchains-landingpage {
+		padding: 80px;
+		height: auto
+	}
+}
+
+.c-section-seven-blockchains-landingpage__logos {
+	display: flex;
+	justify-content: space-between;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-blockchains-landingpage__logos {
+		flex-direction: column
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-blockchains-landingpage__logo {
+		margin-bottom: 50px
+	}
+	.c-section-seven-blockchains-landingpage__logo:last-child {
+		margin-bottom: unset
+	}
+}
+
+.c-section-eight-blockchains-landingpage {
+	margin: 80px 0
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts {
+	position: absolute;
+	color: #000000;
+	font-size: 24px;
+	height: 220px;
+	width: 16.66667%;
+	text-align: center;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0 10px
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--headline {
+	font-size: 58px;
+	font-family: "katarine-web", sans-serif;
+	font-weight: bold;
+	top: 95px;
+	width: 710px;
+	left: 310px;
+	line-height: 1
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--headline {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 3000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--0 {
+	left: calc(100% / 6 * 0 + 100% / 12);
+	top: 362px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--0 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 0ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--1 {
+	left: calc(100% / 6 * 1 + 100% / 12);
+	top: 362px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--1 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--2 {
+	left: calc(100% / 6 * 2 + 100% / 12);
+	top: 362px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--2 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--3 {
+	left: calc(100% / 6 * 3 + 100% / 12);
+	top: 362px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--3 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--4 {
+	left: calc(100% / 6 * 4 + 100% / 12);
+	top: 362px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--4 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--5 {
+	left: calc(100% / 6 * 0);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--5 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--6 {
+	left: calc(100% / 6 * 1);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--6 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--7 {
+	left: calc(100% / 6 * 2);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--7 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--8 {
+	left: calc(100% / 6 * 3);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--8 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--9 {
+	left: calc(100% / 6 * 4);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--9 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.c-section-eight-blockchains-landingpage__inphographic-various-business-texts--10 {
+	left: calc(100% / 6 * 5);
+	top: 555px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-blockchains-landingpage__inphographic-various-business-texts--10 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eight-blockchains-landingpage {
+		display: none
+	}
+}
+
+.u-visible-animation-on-scroll #el-main {
+	stroke-dasharray: 9000;
+	stroke-dashoffset: 9000;
+	animation: inphographicVariousBusinesses2 3s 1s ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #text-main {
+	opacity: 0;
+	animation: inphographicVariousBusinesses3 1500ms 3s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el1 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 0ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el2 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el3 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el4 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el5 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el6 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el7 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el8 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 1750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el9 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el10 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #el11 {
+	opacity: 0;
+	animation: inphographicVariousBusinesses1 500ms 2500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@keyframes inphographicVariousBusinesses1 {
+	0% {
+		opacity: 0;
+		transform: translateX(-400px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+@keyframes inphographicVariousBusinesses2 {
+	0% {
+		stroke-dashoffset: 9000
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 16 16
+	}
+}
+
+@keyframes inphographicVariousBusinesses3 {
+	0% {
+		opacity: 0;
+		transform: translateY(400px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+.c-section-one-machine-learning-landingpage {
+	position: relative;
+	padding-bottom: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-machine-learning-landingpage {
+		padding-bottom: unset
+	}
+}
+
+.c-section-one-machine-learning-landingpage__sparks {
+	width: 100%;
+	height: 100%;
+	position: absolute;
+	top: 0;
+	left: 0;
+	z-index: -1
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-machine-learning-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-one-machine-learning-landingpage__wrapper {
+	position: relative;
+	margin-left: 25%;
+	padding: 130px 25px 100px;
+	background-color: #fff
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-machine-learning-landingpage__wrapper {
+		margin-left: unset;
+		padding: 80px 25px
+	}
+}
+
+.c-section-one-machine-learning-landingpage__headline {
+	color: #000000
+}
+
+.c-section-one-machine-learning-landingpage__description {
+	color: #000000
+}
+
+.c-section-one-machine-learning-landingpage__clutch {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	position: absolute;
+	width: 25%;
+	top: 0;
+	left: -25%;
+	bottom: 0;
+	cursor: default
+}
+
+.c-section-one-machine-learning-landingpage__clutch img {
+	width: 60%;
+	cursor: pointer
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-machine-learning-landingpage__clutch {
+		position: relative;
+		width: 100%;
+		left: 0;
+		padding-top: 24px
+	}
+	.c-section-one-machine-learning-landingpage__clutch img {
+		width: 200px
+	}
+}
+
+.c-section-two-machine-learning-landingpage {
+	position: relative;
+	background-color: #000000;
+	padding-bottom: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-machine-learning-landingpage {
+		padding-top: 80px
+	}
+}
+
+.c-section-two-machine-learning-landingpage__sparks {
+	width: 100%;
+	height: 180px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-machine-learning-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-two-machine-learning-landingpage__wrapper {
+	margin-top: 80px;
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-machine-learning-landingpage__wrapper {
+		margin-top: unset
+	}
+}
+
+.c-section-two-machine-learning-landingpage__headline {
+	color: #fff;
+	margin-right: 25%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-machine-learning-landingpage__headline {
+		margin-right: unset
+	}
+}
+
+.c-section-two-machine-learning-landingpage__description {
+	color: #fff;
+	margin-right: 50%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-machine-learning-landingpage__description {
+		margin-right: unset
+	}
+}
+
+.c-section-three-machine-learning-landingpage {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/daniel-hjalmarsson.jpg");
+	padding-top: 130px;
+	padding-bottom: 130px
+}
+
+.c-section-three-machine-learning-landingpage__box {
+	background-color: #fff;
+	padding: 80px 50px;
+	margin-left: calc(100% / 2);
+	min-height: 665px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-machine-learning-landingpage__box {
+		margin-left: unset;
+		min-height: auto;
+		padding: 80px 25px
+	}
+}
+
+.c-section-four-machine-learning-landingpage__wrapper {
+	margin-right: 25%;
+	padding: 120px 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-machine-learning-landingpage__wrapper {
+		padding: 80px 25px;
+		margin-right: unset
+	}
+}
+
+.c-section-four-machine-learning-landingpage__sparks {
+	position: absolute;
+	left: 75%;
+	top: 0;
+	height: 100%;
+	width: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-machine-learning-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-five-machine-learning-landingpage {
+	position: relative;
+	background-color: #30333E;
+	padding-bottom: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage {
+		padding-bottom: 80px
+	}
+}
+
+.c-section-five-machine-learning-landingpage__sparks {
+	width: 100%;
+	height: 180px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-five-machine-learning-landingpage__wrapper {
+	margin-top: 80px;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-bottom: 320px;
+	position: relative
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage__wrapper {
+		padding-top: 80px;
+		padding-bottom: unset;
+		margin-top: unset
+	}
+}
+
+.c-section-five-machine-learning-landingpage__headline {
+	color: #fff;
+	margin-right: 25%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage__headline {
+		margin-right: unset
+	}
+}
+
+.c-section-five-machine-learning-landingpage__description {
+	color: #fff;
+	margin-right: 50%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage__description {
+		margin-right: unset
+	}
+}
+
+.c-section-five-machine-learning-landingpage__inphographic {
+	position: absolute;
+	right: 0;
+	top: 175px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-machine-learning-landingpage__inphographic {
+		display: none
+	}
+}
+
+.c-section-five-machine-learning-landingpage__inphographic-texts {
+	position: absolute;
+	color: #fff;
+	font-size: 24px;
+	width: 200px;
+	text-align: center;
+	top: 310px
+}
+
+.c-section-five-machine-learning-landingpage__inphographic-texts--headline {
+	font-size: 32px;
+	top: 103px;
+	width: 100%
+}
+
+.c-section-five-machine-learning-landingpage__inphographic-texts--1 {
+	left: 10px
+}
+
+.c-section-five-machine-learning-landingpage__inphographic-texts--2 {
+	left: 232px
+}
+
+.c-section-five-machine-learning-landingpage__inphographic-texts--3 {
+	left: 455px
+}
+
+.u-visible-animation-on-scroll .c-section-five-machine-learning-landingpage__inphographic-texts--headline {
+	opacity: 0;
+	animation: inphographicOurServicesMl3 1500ms 3000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@keyframes inphographicOurServicesMl3 {
+	0% {
+		opacity: 0;
+		transform: translateY(100px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+.u-visible-animation-on-scroll #inphographicOurServicesMl-circle-1 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-five-machine-learning-landingpage__inphographic-texts--1 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 600ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #inphographicOurServicesMl-circle-2 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-five-machine-learning-landingpage__inphographic-texts--2 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 1200ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #inphographicOurServicesMl-circle-3 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 1500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-five-machine-learning-landingpage__inphographic-texts--3 {
+	opacity: 0;
+	animation: inphographicOurServicesMl1 700ms 1800ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@keyframes inphographicOurServicesMl1 {
+	0% {
+		opacity: 0;
+		transform: translateX(-100px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+.u-visible-animation-on-scroll #inphographicOurServicesMl-el-main {
+	stroke-dasharray: 1100;
+	stroke-dashoffset: 1100;
+	animation: inphographicOurServicesMl2 3s 800ms ease-in-out forwards
+}
+
+@keyframes inphographicOurServicesMl2 {
+	0% {
+		stroke-dashoffset: 1100
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 16 16
+	}
+}
+
+.c-section-six-machine-learning-landingpage__full-width {
+	position: relative;
+	background-color: #000000;
+	color: #fff
+}
+
+.c-section-six-machine-learning-landingpage__image {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/chuttersnap.jpg");
+	position: absolute;
+	height: 100%;
+	left: 50%;
+	right: 0
+}
+
+@media (max-width: 83.115em) {
+	.c-section-six-machine-learning-landingpage__image {
+		position: relative;
+		height: 400px;
+		left: 0
+	}
+}
+
+.c-section-six-machine-learning-landingpage__text-column {
+	color: #fff;
+	padding: 140px 25px 120px;
+	margin-right: 50%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-six-machine-learning-landingpage__text-column {
+		margin-right: unset;
+		padding: 80px 25px
+	}
+}
+
+.c-section-six-machine-learning-landingpage__headline {
+	line-height: 1
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-machine-learning-landingpage {
+		display: none
+	}
+}
+
+.c-section-seven-machine-learning-landingpage__wrapper {
+	margin-right: 50%;
+	padding: 120px 25px 80px;
+	color: #000000
+}
+
+.c-section-seven-machine-learning-landingpage__sparks {
+	position: absolute;
+	left: 50%;
+	top: 0;
+	height: 100%;
+	width: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-machine-learning-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-eight-machine-learning-landingpage {
+	margin: 80px auto
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eight-machine-learning-landingpage {
+		display: none
+	}
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts {
+	font-size: 24px;
+	color: #000000;
+	width: 221.66667px;
+	text-align: center;
+	position: absolute;
+	top: 100px
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--1 {
+	left: 0px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--1 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 800ms ease-in-out forwards
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--2 {
+	left: 221.66667px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--2 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 2000ms ease-in-out forwards
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--3 {
+	left: 443.33333px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--3 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 3200ms ease-in-out forwards
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--4 {
+	left: 665px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--4 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 4400ms ease-in-out forwards
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--5 {
+	left: 886.66667px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--5 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 5600ms ease-in-out forwards
+}
+
+.c-section-eight-machine-learning-landingpage__inphographic-texts--6 {
+	left: 1108.33333px
+}
+
+.u-visible-animation-on-scroll .c-section-eight-machine-learning-landingpage__inphographic-texts--6 {
+	opacity: 0;
+	animation: variousBusinessesText 1s 6800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-1 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 0ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-1 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 0ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-2 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-2 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-3 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-3 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-4 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-4 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-5 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-5 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-6 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: variousBusinessesNoDash 3s 6000ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #various-businesses-circle-6 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: variousBusinessesDash 3s 6000ms ease-in-out forwards
+}
+
+@keyframes variousBusinessesNoDash {
+	0% {
+		stroke-dashoffset: 1000
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 1000
+	}
+}
+
+@keyframes variousBusinessesDash {
+	0% {
+		stroke-dashoffset: 520
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 16 16
+	}
+}
+
+@keyframes variousBusinessesText {
+	0% {
+		transform: translateY(50px)
+	}
+	100% {
+		transform: translateY(0);
+		opacity: 1
+	}
+}
+
+.c-section-nine-machine-learning-landingpage {
+	background-color: #30333E;
+	color: #fff
+}
+
+.c-section-nine-machine-learning-landingpage__wrapper-sparks {
+	height: 120px;
+	position: relative
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-machine-learning-landingpage__wrapper-sparks {
+		display: none
+	}
+}
+
+.c-section-nine-machine-learning-landingpage__sparks {
+	top: 0;
+	right: 75%;
+	position: absolute;
+	height: inherit;
+	width: 100%
+}
+
+.c-section-nine-machine-learning-landingpage__wrapper-content {
+	padding: 40px 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-machine-learning-landingpage__wrapper-content {
+		padding: 80px 25px
+	}
+}
+
+.c-section-ten-machine-learning-landingpage {
+	position: relative
+}
+
+.c-section-ten-machine-learning-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-ten-machine-learning-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-ten-machine-learning-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/ml-case-study.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-ten-machine-learning-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-ten-machine-learning-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-ten-machine-learning-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-ten-machine-learning-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-machine-learning-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-machine-learning-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-ten-machine-learning-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-machine-learning-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-ten-machine-learning-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-ten-machine-learning-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-ten-machine-learning-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-ten-machine-learning-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-ten-machine-learning-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-ten-machine-learning-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-eleven-machine-learning-landingpage {
+	position: relative
+}
+
+.c-section-eleven-machine-learning-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-eleven-machine-learning-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-eleven-machine-learning-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/books.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-eleven-machine-learning-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-eleven-machine-learning-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-eleven-machine-learning-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-eleven-machine-learning-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-machine-learning-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-machine-learning-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-eleven-machine-learning-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-machine-learning-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-eleven-machine-learning-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-eleven-machine-learning-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-eleven-machine-learning-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-eleven-machine-learning-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-eleven-machine-learning-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-eleven-machine-learning-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-one-telematics-landingpage__wrapper {
+	margin-right: 25%;
+	padding: 120px 25px;
+	color: #000000
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-telematics-landingpage__wrapper {
+		padding: 80px 25px;
+		margin-right: unset
+	}
+}
+
+.c-section-one-telematics-landingpage__sparks {
+	position: absolute;
+	left: 75%;
+	top: 0;
+	height: 100%;
+	width: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-one-telematics-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-two-telematics-landingpage {
+	color: #fff;
+	position: relative
+}
+
+.c-section-two-telematics-landingpage__headline {
+	margin-left: calc(100% / 3);
+	padding-left: 25px;
+	margin-bottom: 50px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__headline {
+		margin-left: unset
+	}
+}
+
+.c-section-two-telematics-landingpage__left,
+.c-section-two-telematics-landingpage__right {
+	position: absolute;
+	top: 0;
+	height: 100%
+}
+
+.c-section-two-telematics-landingpage__left-photo {
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 200px;
+	height: 100%;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/matt-duncan-127528-unsplash.jpg")
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__left-photo {
+		display: none
+	}
+}
+
+.c-section-two-telematics-landingpage__right {
+	background-color: #30333E;
+	width: 200%;
+	z-index: -1;
+	margin-left: 25%;
+	left: 0
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__right {
+		width: 100%;
+		margin-left: unset
+	}
+}
+
+.c-section-two-telematics-landingpage__content {
+	margin-left: 25%;
+	padding-top: 120px;
+	padding-bottom: 120px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__content {
+		margin-left: unset
+	}
+}
+
+.c-section-two-telematics-landingpage__wrapper-inphographic {
+	display: flex
+}
+
+.c-section-two-telematics-landingpage__wrapper-svg {
+	width: calc(100% / 3);
+	height: 1195px;
+	position: relative;
+	display: flex;
+	justify-content: center
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__wrapper-svg {
+		display: none
+	}
+}
+
+.c-section-two-telematics-landingpage__wrapper-text {
+	width: calc(100% * 2/3);
+	padding: 0 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__wrapper-text {
+		width: unset
+	}
+}
+
+.c-section-two-telematics-landingpage__text {
+	height: calc(100% / 6);
+	display: flex;
+	align-items: center;
+	font-size: 24px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-two-telematics-landingpage__text {
+		height: unset;
+		margin-bottom: 25px
+	}
+}
+
+.c-section-two-telematics-landingpage__inphographic-item {
+	position: absolute;
+	font-size: 24px;
+	height: calc(100% / 6);
+	padding: 0 80px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	text-align: center
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--0 {
+	top: calc(100% / 6 * 0);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 0ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--1 {
+	top: calc(100% / 6 * 1);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--2 {
+	top: calc(100% / 6 * 2);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--3 {
+	top: calc(100% / 6 * 3);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--4 {
+	top: calc(100% / 6 * 4);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--5 {
+	top: calc(100% / 6 * 5);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll .c-section-two-telematics-landingpage__inphographic-item--6 {
+	top: calc(100% / 6 * 6);
+	opacity: 0;
+	animation: inphographicOurServices 500ms 3000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p1 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p2 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p3 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p4 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p5 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p6 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p7 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 1750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p8 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p9 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2250ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p10 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2500ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p11 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 2750ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+.u-visible-animation-on-scroll #ourApproachInfographic-p12 {
+	opacity: 0;
+	animation: inphographicOurServices 500ms 3000ms cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards
+}
+
+@keyframes inphographicOurServices {
+	0% {
+		opacity: 0;
+		transform: translateX(-400px)
+	}
+	100% {
+		opacity: 1;
+		transform: translateX(0)
+	}
+}
+
+.c-section-three-telematics-landingpage {
+	padding-top: 120px
+}
+
+.c-section-three-telematics-landingpage__wrapper-heading {
+	padding-left: 25px;
+	padding-right: 25px;
+	margin-bottom: 80px
+}
+
+.c-section-three-telematics-landingpage__section-text {
+	display: flex;
+	margin-bottom: 50px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-telematics-landingpage__section-text {
+		flex-direction: column
+	}
+}
+
+.c-section-three-telematics-landingpage__left {
+	width: 25%;
+	color: #000000;
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-telematics-landingpage__left {
+		width: unset;
+		margin-bottom: 20px
+	}
+}
+
+@media (max-width: 104.99em) {
+	.c-section-three-telematics-landingpage__left h3 {
+		font-size: 32px
+	}
+}
+
+.c-section-three-telematics-landingpage__right {
+	width: 75%;
+	border-left: 1px solid #000000
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-telematics-landingpage__right {
+		border-left: unset;
+		width: unset
+	}
+}
+
+.c-section-three-telematics-landingpage__p {
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+.c-section-three-telematics-landingpage__sparks {
+	height: 120px;
+	width: 100%;
+	margin-top: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-three-telematics-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-four-telematics-landingpage {
+	background-color: #D9D9D6;
+	position: relative;
+	padding-top: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-telematics-landingpage {
+		padding-top: unset
+	}
+}
+
+.c-section-four-telematics-landingpage__wrapper-content {
+	margin-left: 25%;
+	position: relative;
+	z-index: 2;
+	position: relative;
+	padding: 80px 25px
+}
+
+.c-section-four-telematics-landingpage__wrapper-content:before {
+	position: absolute;
+	content: "";
+	left: 0;
+	top: 0;
+	width: 100%;
+	height: 100%;
+	background-color: #D9D9D6;
+	z-index: 1
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-telematics-landingpage__wrapper-content {
+		margin-left: unset
+	}
+}
+
+.c-section-four-telematics-landingpage__section-content {
+	margin-top: 80px
+}
+
+.c-section-four-telematics-landingpage__section-headline {
+	margin-top: 20px;
+	margin-bottom: 10px
+}
+
+.c-section-four-telematics-landingpage__headline,
+.c-section-four-telematics-landingpage__p-top,
+.c-section-four-telematics-landingpage__section-headline,
+.c-section-four-telematics-landingpage__p,
+.c-section-four-telematics-landingpage__icon {
+	position: relative;
+	z-index: 2
+}
+
+.c-section-four-telematics-landingpage__sparks {
+	position: absolute;
+	left: 0;
+	top: 0;
+	height: 100%;
+	width: 100%;
+	z-index: 0
+}
+
+@media (max-width: 83.115em) {
+	.c-section-four-telematics-landingpage__sparks {
+		display: none
+	}
+}
+
+.c-section-five-telematics-landingpage {
+	background-color: #000000;
+	color: #fff;
+	padding-top: 120px;
+	padding-bottom: 120px
+}
+
+.c-section-five-telematics-landingpage__wrapper-headline {
+	width: 50%;
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-telematics-landingpage__wrapper-headline {
+		width: unset
+	}
+}
+
+.c-section-five-telematics-landingpage__section-content {
+	display: flex;
+	margin-top: 80px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-telematics-landingpage__section-content {
+		flex-direction: column
+	}
+}
+
+.c-section-five-telematics-landingpage__left {
+	width: 25%;
+	display: flex;
+	justify-content: center
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-telematics-landingpage__left {
+		width: unset;
+		justify-content: flex-start;
+		padding-left: 25px;
+		padding-right: 25px;
+		margin-bottom: 25px
+	}
+	.c-section-five-telematics-landingpage__left img {
+		max-width: 60px;
+		max-height: 60px
+	}
+}
+
+.c-section-five-telematics-landingpage__right {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-five-telematics-landingpage__right {
+		width: unset
+	}
+}
+
+.c-section-five-telematics-landingpage__section-headline {
+	margin-bottom: 20px
+}
+
+.c-section-six-telematics-landingpage {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/alexandre-godreau-510220-unsplash.jpg");
+	padding-top: 130px;
+	padding-bottom: 130px
+}
+
+.c-section-six-telematics-landingpage__box {
+	background-color: #fff;
+	padding: 80px 50px;
+	margin-left: calc(100% / 2);
+	min-height: 665px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-six-telematics-landingpage__box {
+		margin-left: unset;
+		min-height: auto;
+		padding-left: 25px;
+		padding-right: 25px
+	}
+}
+
+.c-section-six-telematics-landingpage__headline {
+	color: #000000;
+	margin-bottom: 10px
+}
+
+.c-section-six-telematics-landingpage__section-text {
+	margin-top: 50px
+}
+
+.c-section-seven-telematics-landingpage {
+	padding-top: 120px;
+	font-size: 0;
+	overflow: hidden
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-telematics-landingpage {
+		padding-left: unset;
+		padding-right: unset
+	}
+}
+
+.c-section-seven-telematics-landingpage__wrapper-padding {
+	padding-left: 25px;
+	padding-right: 25px
+}
+
+.c-section-seven-telematics-landingpage__wrapper-map {
+	position: relative;
+	margin-top: 80px
+}
+
+.c-section-seven-telematics-landingpage__wrapper-inphographic {
+	margin: 70px auto 90px;
+	position: relative;
+	width: 1330px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-telematics-landingpage__wrapper-inphographic {
+		display: none
+	}
+}
+
+.c-section-seven-telematics-landingpage__map-legend {
+	position: absolute;
+	left: -30px;
+	bottom: 70px;
+	height: 230px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-seven-telematics-landingpage__map-legend {
+		display: none
+	}
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts {
+	color: #000000;
+	font-size: 24px;
+	position: absolute;
+	text-align: center
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts--1 {
+	top: 14px;
+	width: 623px;
+	left: 87px
+}
+
+.u-visible-animation-on-scroll .c-section-seven-telematics-landingpage__inphographic-texts--1 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 2400ms ease-in-out forwards
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts--2 {
+	top: 47px;
+	width: 500px;
+	left: 672px
+}
+
+.u-visible-animation-on-scroll .c-section-seven-telematics-landingpage__inphographic-texts--2 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 4800ms ease-in-out forwards
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts--3 {
+	top: 500px;
+	width: 320px;
+	left: -30px
+}
+
+.u-visible-animation-on-scroll .c-section-seven-telematics-landingpage__inphographic-texts--3 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 1200ms ease-in-out forwards
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts--4 {
+	top: 500px;
+	width: 430px;
+	left: 444px
+}
+
+.u-visible-animation-on-scroll .c-section-seven-telematics-landingpage__inphographic-texts--4 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 3600ms ease-in-out forwards
+}
+
+.c-section-seven-telematics-landingpage__inphographic-texts--5 {
+	top: 500px;
+	width: 290px;
+	left: 1049px
+}
+
+.u-visible-animation-on-scroll .c-section-seven-telematics-landingpage__inphographic-texts--5 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 6000ms ease-in-out forwards
+}
+
+.c-section-seven-telematics-landingpage .countryPath {
+	transition: all 300ms ease
+}
+
+.c-section-seven-telematics-landingpage .countryPath:hover {
+	cursor: pointer;
+	box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.25)
+}
+
+.u-visible-animation-on-scroll #line--1-2 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #line--3-4 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #line--5-6 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #line--7-8 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #line--9-10 {
+	opacity: 0;
+	animation: sparkbitTelematicsText 1s 6000ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #icon-1 {
+	opacity: 0;
+	animation: sparkbitTelematicsIcon 2s 0ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #icon-2 {
+	opacity: 0;
+	animation: sparkbitTelematicsIcon 2s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #icon-3 {
+	opacity: 0;
+	animation: sparkbitTelematicsIcon 2s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #icon-4 {
+	opacity: 0;
+	animation: sparkbitTelematicsIcon 2s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #icon-5 {
+	opacity: 0;
+	animation: sparkbitTelematicsIcon 2s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-1 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 0ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-1 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 0ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-2 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-2 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 1200ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-3 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-3 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 2400ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-4 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-4 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 3600ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-5 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-5 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 4800ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-6 .nodash {
+	stroke-dasharray: 1000;
+	stroke-dashoffset: 1000;
+	animation: sparkbitTelematicsNoDash 3s 6000ms ease-in-out forwards
+}
+
+.u-visible-animation-on-scroll #sparkbit-telematics-circle-6 .dash {
+	stroke-dasharray: 520;
+	stroke-dashoffset: 520;
+	animation: sparkbitTelematicsDash 3s 6000ms ease-in-out forwards
+}
+
+@keyframes sparkbitTelematicsNoDash {
+	0% {
+		stroke-dashoffset: 1000
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 1000
+	}
+}
+
+@keyframes sparkbitTelematicsDash {
+	0% {
+		stroke-dashoffset: 520
+	}
+	100% {
+		stroke-dashoffset: 0;
+		stroke-dasharray: 16 16
+	}
+}
+
+@keyframes sparkbitTelematicsText {
+	0% {
+		transform: translateY(50px)
+	}
+	100% {
+		transform: translateY(0);
+		opacity: 1
+	}
+}
+
+@keyframes sparkbitTelematicsIcon {
+	0% {
+		transform: translateY(50px);
+		opacity: 0
+	}
+	100% {
+		transform: translateY(0);
+		opacity: 1
+	}
+}
+
+.c-section-eight-telematics-landingpage {
+	background-color: #30333E;
+	color: #fff
+}
+
+.c-section-eight-telematics-landingpage__wrapper-sparks {
+	height: 120px;
+	position: relative
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eight-telematics-landingpage__wrapper-sparks {
+		display: none
+	}
+}
+
+.c-section-eight-telematics-landingpage__sparks {
+	top: 0;
+	right: 75%;
+	position: absolute;
+	height: inherit;
+	width: 100%
+}
+
+.c-section-eight-telematics-landingpage__wrapper-content {
+	padding: 40px 25px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eight-telematics-landingpage__wrapper-content {
+		padding: 80px 25px
+	}
+}
+
+.c-section-nine-telematics-landingpage {
+	position: relative
+}
+
+.c-section-nine-telematics-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-nine-telematics-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-nine-telematics-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/case-studies1-telematics.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-nine-telematics-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-nine-telematics-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-nine-telematics-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-nine-telematics-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-nine-telematics-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-nine-telematics-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-nine-telematics-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-nine-telematics-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-nine-telematics-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-nine-telematics-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-nine-telematics-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-nine-telematics-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-nine-telematics-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-nine-telematics-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-ten-telematics-landingpage {
+	position: relative
+}
+
+.c-section-ten-telematics-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-ten-telematics-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-ten-telematics-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/case-studies2-telematics.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-ten-telematics-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-ten-telematics-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-ten-telematics-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-ten-telematics-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-telematics-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-telematics-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-ten-telematics-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-ten-telematics-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-ten-telematics-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-ten-telematics-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-ten-telematics-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-ten-telematics-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-ten-telematics-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-ten-telematics-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-eleven-telematics-landingpage {
+	position: relative
+}
+
+.c-section-eleven-telematics-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-eleven-telematics-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-eleven-telematics-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/case-studies3-telematics.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-eleven-telematics-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-eleven-telematics-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-eleven-telematics-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-eleven-telematics-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-telematics-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-telematics-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-eleven-telematics-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-eleven-telematics-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-eleven-telematics-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-eleven-telematics-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-eleven-telematics-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-eleven-telematics-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-eleven-telematics-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-eleven-telematics-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-twelve-telematics-landingpage {
+	position: relative
+}
+
+.c-section-twelve-telematics-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-twelve-telematics-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-twelve-telematics-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/case-studies4-telematics.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-twelve-telematics-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-twelve-telematics-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-twelve-telematics-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-twelve-telematics-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-twelve-telematics-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-twelve-telematics-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-twelve-telematics-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-twelve-telematics-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-twelve-telematics-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-twelve-telematics-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-twelve-telematics-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-twelve-telematics-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-twelve-telematics-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-twelve-telematics-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-thirteen-telematics-landingpage {
+	position: relative
+}
+
+.c-section-thirteen-telematics-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-thirteen-telematics-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-thirteen-telematics-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/case-studies5-telematics.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-thirteen-telematics-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-thirteen-telematics-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-thirteen-telematics-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-thirteen-telematics-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-thirteen-telematics-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-thirteen-telematics-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-thirteen-telematics-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-thirteen-telematics-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-thirteen-telematics-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-thirteen-telematics-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-thirteen-telematics-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-thirteen-telematics-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-thirteen-telematics-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-thirteen-telematics-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-section-bpi-blockchains-landingpage {
+	position: relative
+}
+
+.c-section-bpi-blockchains-landingpage__section-one {
+	padding: 120px 25px 50px 25px;
+	width: 75%
+}
+
+.c-section-bpi-blockchains-landingpage__wrapper-section-one {
+	position: relative
+}
+
+.c-section-bpi-blockchains-landingpage__right-photo {
+	background-position: center;
+	background-repeat: no-repeat;
+	background-size: cover;
+	background-image: url("../img/bpi-photo.jpg");
+	height: 512px;
+	width: 512px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	z-index: 2
+}
+
+@media (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__right-photo {
+		display: none
+	}
+}
+
+.c-section-bpi-blockchains-landingpage__description {
+	color: #000000;
+	font-size: 32px
+}
+
+.c-section-bpi-blockchains-landingpage__headline {
+	line-height: 1;
+	margin-right: 25%
+}
+
+.c-section-bpi-blockchains-landingpage__section-two {
+	background-color: #D9D9D6
+}
+
+.c-section-bpi-blockchains-landingpage__headline_5 {
+	color: #000000;
+	margin-bottom: 25px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-bpi-blockchains-landingpage__p {
+	margin-bottom: 50px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-bpi-blockchains-landingpage__p:last-child {
+	margin-bottom: unset
+}
+
+.c-section-bpi-blockchains-landingpage__list {
+	font-size: 24px;
+	margin-bottom: 40px;
+	position: relative;
+	z-index: 1
+}
+
+.c-section-bpi-blockchains-landingpage__list--smaller {
+	font-size: 18px
+}
+
+.c-section-bpi-blockchains-landingpage__wrapper-section-two {
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__wrapper-section-two {
+		flex-direction: column
+	}
+}
+
+.c-section-bpi-blockchains-landingpage__left {
+	width: 75%;
+	padding-left: 25px;
+	padding-right: 25px;
+	padding-top: 80px;
+	padding-bottom: 160px
+}
+
+@media (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__left {
+		padding-bottom: 80px;
+		width: unset
+	}
+}
+
+.c-section-bpi-blockchains-landingpage__right {
+	width: 25%;
+	padding: 350px 25px 25px 25px;
+	background-color: #fff;
+	position: relative
+}
+
+.c-section-bpi-blockchains-landingpage__right:before {
+	content: "";
+	background-color: #fff;
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 1000px;
+	height: 100%
+}
+
+@media (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__right:before {
+		width: unset
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__right {
+		padding: 80px 25px 25px 25px;
+		width: unset;
+		border-bottom: 1px solid #D9D9D6
+	}
+	.c-section-bpi-blockchains-landingpage__right:last-child {
+		border-bottom: unset
+	}
+}
+
+@media (max-width: 83.115em) and (max-width: 83.115em) {
+	.c-section-bpi-blockchains-landingpage__right:last-child {
+		margin-bottom: 80px
+	}
+}
+
+.c-footer {
+	background-color: #000000
+}
+
+.c-footer__wrapper {
+	margin-left: 25%;
+	margin-right: 25%;
+	margin-bottom: 0;
+	padding: 80px 25px 60px;
+	color: #fff;
+	min-height: 426px;
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__wrapper {
+		margin-left: unset;
+		margin-right: unset
+	}
+}
+
+.c-footer__wrapper-bottom {
+	height: 75px;
+	border-top: 1px solid rgba(217, 217, 214, 0.2);
+	display: flex
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__wrapper-bottom {
+		flex-direction: column;
+		height: auto
+	}
+}
+
+.c-footer__column {
+	display: flex;
+	align-items: center;
+	padding-left: 25px;
+	padding-right: 25px;
+	height: 100%;
+	width: 25%
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__column {
+		justify-content: center;
+		padding: 25px
+	}
+}
+
+.c-footer__column--justyfy-end {
+	justify-content: flex-end
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__column--hide-on-mobile {
+		display: none
+	}
+}
+
+.c-footer__column--justyfy-space-between {
+	justify-content: space-between
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__column--justyfy-space-between {
+		justify-content: center
+	}
+}
+
+@media (max-width: 83.115em) {
+	.c-footer__column {
+		width: 100%
+	}
+}
+
+.c-footer__icon {
+	max-width: 23px;
+	max-height: 15px
+}
+
+.c-footer__icon--pikto {
+	max-width: unset;
+	max-height: unset
+}
+
+.c-footer__icon--pikto svg {
+	width: 100px;
+	height: 38px
+}
+
+.c-footer__icon--pikto path.logo__cls-1 {
+	display: none
+}
+
+.c-footer__icon-link {
+	fill: #fff;
+	transition: all 300ms ease;
+	margin-left: 24px;
+	display: flex
+}
+
+.c-footer__icon-link:first-child {
+	margin-left: unset
+}
+
+.c-footer__icon-link:hover {
+	fill: #30333E
+}
+
+.c-footer__link {
+	color: #fff;
+	text-decoration: none;
+	margin-left: 12.5px;
+	position: relative
+}
+
+.c-footer__link:before {
+	content: "";
+	width: 0;
+	height: 1px;
+	display: block;
+	left: 0;
+	bottom: 0;
+	background-color: #fff;
+	position: absolute;
+	transition: all 300ms ease
+}
+
+.c-footer__link:hover:before {
+	width: 100%
+}
+
+.c-footer__wrapper-copyright {
+	color: #fff;
+	display: flex;
+	align-items: center;
+	height: 100%;
+	white-space: nowrap
+}
+
+.c-messages {
+	position: fixed;
+	left: 0;
+	top: 0;
+	right: 0;
+	width: 100%;
+	z-index: 100;
+	background-color: #fff;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.25);
+	min-height: 94px;
+	transform: translateY(-150px);
+	opacity: 0;
+	transition: all 300ms ease
+}
+
+.c-messages__content {
+	color: #000000;
+	font-size: 24px;
+	font-weight: bold;
+	padding: 25px
+}
+
+.c-messages--show {
+	transform: translateY(0);
+	opacity: 1
+}
+
+.u-hidden-visually {
+	border: 0;
+	clip: rect(0 0 0 0);
+	clip-path: inset(50%);
+	height: 1px;
+	margin: -1px;
+	overflow: hidden;
+	padding: 0;
+	position: absolute;
+	white-space: nowrap;
+	width: 1px
+}
+
+.u-hidden {
+	display: none !important
+}
+
+.u-hidden\@mobile {
+	display: none
+}
+
+@media (min-width: 20em) {
+	.u-hidden\@mobile {
+		display: block
+	}
+}
+
+.u-detect-to-hide {
+	opacity: 0;
+	transform: translateY(30px) scale(1);
+	transition: 1200ms cubic-bezier(0.175, 0.885, 0.32, 1.275)
+}
+
+.u-visible-on-scroll {
+	opacity: 1;
+	transform: translateX(0) scale(1)
+}
+
+.u-show {
+	display: block
+}
+
+.u-hide {
+	display: none
+}
