@@ -1,38 +1,121 @@
-<html lang="en" style="--wm-toolbar-height: 67px;"><head>
+<?php
+// Seção aberta ao carregar, conforme o endereço (o .htaccess manda /crypto, /sobre etc. para este arquivo).
+// O JavaScript lê data-template e data-sector do <main id="site-wrapper">.
+$nm_slug = strtolower(trim((string) parse_url($_SERVER['REQUEST_URI'] ?? '/', PHP_URL_PATH), '/'));
+$nm_template = 'sector';
+$nm_setor = 'buildchain';
+if (in_array($nm_slug, ['buildchain', 'crypto', 'biology', 'engineering', 'economics'], true)) {
+    $nm_setor = $nm_slug;
+} elseif ($nm_slug === 'galaxy') {
+    $nm_template = 'galaxy';
+} elseif ($nm_slug === 'sobre' || $nm_slug === 'landing') {
+    $nm_template = 'landing';
+}
+?>
+<!DOCTYPE html>
+<html lang="pt-BR"><head>
 
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Numerals Token</title>
-  <meta name="Description" content="Criamos hoje, as startups mais inovadoras de amanhã.">
+  <title>Numerals Token | Investimento em startups, blockchain e Web3</title>
+  <meta name="description" content="A Numerals investe nas startups mais inovadoras de amanhã: Web3, biologia programável, computação e engenharia, conhecimento e dados. Conheça o Numerals Token.">
+  <link rel="canonical" href="https://numerals.com.br/">
+  <link rel="alternate" type="text/markdown" href="https://numerals.com.br/index.md" title="Numerals em Markdown">
 
-  <meta name="robots" content="noindex,nofollow">
-  <meta name="google" content="nositelinkssearchbox">
+  <meta name="robots" content="index,follow,max-image-preview:large">
   <meta name="google" content="notranslate">
 
-  
-  <meta property="og:url" content="https://www.numerals.com.br/">
+  <meta property="og:url" content="https://numerals.com.br/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Numerals Token">
-  <meta property="og:image" content="assets/svg/numerals.svg?w=600&amp;auto=format">
-  <meta property="og:description" content="Criamos hoje, as startups mais inovadoras de amanhã.">
-  <meta property="og:site_name" content="Numerals Token">
+  <meta property="og:title" content="Numerals Token | Investimento em startups, blockchain e Web3">
+  <meta property="og:image" content="https://numerals.com.br/ico/android-chrome-512x512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Numerals">
+  <meta property="og:description" content="A Numerals investe nas startups mais inovadoras de amanhã: Web3, biologia programável, computação e engenharia, conhecimento e dados.">
+  <meta property="og:site_name" content="Numerals">
   <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@buildinbrazil">
+  <meta name="twitter:title" content="Numerals Token | Investimento em startups, blockchain e Web3">
+  <meta name="twitter:description" content="A Numerals investe nas startups mais inovadoras de amanhã: Web3, biologia programável, computação e engenharia, conhecimento e dados.">
+  <meta name="twitter:image" content="https://numerals.com.br/ico/android-chrome-512x512.png">
 
-  
   <link rel="apple-touch-icon" sizes="180x180" href="https://numerals.com.br/ico/apple-touch-icon.png">
   <link rel="icon" type="image/png" sizes="32x32" href="https://numerals.com.br/ico/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="https://numerals.com.br/ico/favicon-16x16.png">
-  <link rel="manifest" href="https://numerals.com.br/ico/manifest.json">
+  <link rel="manifest" href="https://numerals.com.br/ico/site.webmanifest">
   <link rel="shortcut icon" href="https://numerals.com.br/ico/favicon.ico">
   <meta name="msapplication-TileColor" content="#ffffff">
-  <meta name="msapplication-config" content="https://numerals.com.br/ico//browserconfig.xml">
-  <meta name="theme-color" content="currentColor">
+  <meta name="theme-color" content="#000000">
 
   <link rel="stylesheet" href="bundle/main.css?v=5">
 
-<meta id="acfifjfajpekbmhmjppnmmjgmhjkildl"><meta id="dcngeagmmhegagicpcmpinaoklddcgon"></head>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://numerals.com.br/#organization",
+        "name": "Numerals",
+        "alternateName": "Numerals Token",
+        "legalName": "M&C LTDA",
+        "taxID": "68.716.930/0001-80",
+        "url": "https://numerals.com.br/",
+        "logo": "https://numerals.com.br/ico/android-chrome-512x512.png",
+        "description": "A Numerals investe em startups e iniciativas de tecnologia criteriosamente selecionadas, em Web3 e blockchain, biologia programável, computação e engenharia, conhecimento e dados, e desenvolve software financeiro com foco em experiência do usuário e segurança.",
+        "email": "contato@numerals.com.br",
+        "telephone": "+55 11 94492-0944",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Gustavo Ambrust, 36 - Cambuí",
+          "addressLocality": "Campinas",
+          "addressRegion": "SP",
+          "addressCountry": "BR"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "contato@numerals.com.br",
+          "telephone": "+55 11 94492-0944",
+          "availableLanguage": ["pt-BR", "en"]
+        },
+        "founder": { "@type": "Person", "name": "Marcio Rosa", "jobTitle": "Chairman" },
+        "sameAs": [
+          "https://www.linkedin.com/company/numerals",
+          "https://www.instagram.com/numerals",
+          "https://x.com/buildinbrazil",
+          "https://token.numerals.com.br/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://numerals.com.br/#website",
+        "url": "https://numerals.com.br/",
+        "name": "Numerals",
+        "inLanguage": "pt-BR",
+        "publisher": { "@id": "https://numerals.com.br/#organization" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://numerals.com.br/#webpage",
+        "url": "https://numerals.com.br/",
+        "name": "Numerals Token | Investimento em startups, blockchain e Web3",
+        "description": "A Numerals investe nas startups mais inovadoras de amanhã: Web3, biologia programável, computação e engenharia, conhecimento e dados.",
+        "inLanguage": "pt-BR",
+        "isPartOf": { "@id": "https://numerals.com.br/#website" },
+        "about": { "@id": "https://numerals.com.br/#organization" },
+        "primaryImageOfPage": "https://numerals.com.br/ico/android-chrome-512x512.png"
+      }
+    ]
+  }
+  </script>
+  <script src="js/webmcp.js" defer></script>
+
+</head>
 
 
 <style>
@@ -42,6 +125,7 @@ img[src$=".svg"] {
 </style>
 
   <body class="">
+    <h1 style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;">Numerals Token: investimento nas startups mais inovadoras de amanhã</h1>
  
     <!-- Shared data -->
     <script>
@@ -62,7 +146,7 @@ img[src$=".svg"] {
 
     <!-- Main wrapper -->
     
-      <main id="site-wrapper" data-template="sector" data-sector="buildchain">
+      <main id="site-wrapper" data-template="<?= $nm_template ?>" data-sector="<?= $nm_setor ?>">
         
 
 
@@ -794,7 +878,7 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
   
 </svg>
 </a>
-        <a class="icon__hover-trigger" target="_blank" href="https://ico.blockchainventures.com.br/register">Cadastro
+        <a class="icon__hover-trigger" target="_blank" href="https://token.numerals.com.br/register">Cadastro
 <svg class="icon icon__round icon__size-small" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
   <circle class="icon__default-circle" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke"></circle>
@@ -2393,7 +2477,7 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
     
       <div class="popup__legal-item">
         <h3>Campinas-SP</h3>
-        <p>Norte Sul 575,<br>Cambuí</p>
+        <p>Rua Gustavo Ambrust, 36,<br>Cambuí</p>
       </div>
     
       <div class="popup__legal-item">
@@ -2455,6 +2539,8 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
 
   <div class="footer__zone">
     <p class="footer__not-mobile"></p>
+    <!-- Links para o Google e agentes de IA: ficam no HTML, mas não aparecem na tela -->
+    <nav aria-label="Institucional" style="position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;"><a href="/sobre">Sobre</a> · <a href="mailto:contato@numerals.com.br">Contato</a> · <a href="https://token.numerals.com.br/terms-and-condition" target="_blank" rel="noopener">Termos de Uso</a> · <a href="https://token.numerals.com.br/privacy-policy" target="_blank" rel="noopener">Privacidade</a></nav>
     
   </div>
 
@@ -2518,7 +2604,31 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
 
     <!-- Canvas - scripts -->
 
-    <script src="bundle/main.js?v=15"></script><canvas width="1069" height="697" style="display: block; width: 1069px; height: 697px;" class="canvas__view"></canvas>
+    <script src="bundle/main.js?v=16"></script>
+    <script>
+      // Tela "iniciar": aparece só na primeira visita à home. Nos links diretos de seção (/crypto, /sobre...)
+      // e em quem já entrou antes, o site entra sozinho sem áudio, como o clique em "continue sem áudio".
+      // (O navegador só deixa tocar som depois de um clique; o botão "audio" do rodapé liga o som.)
+      (function () {
+        var CHAVE = 'numerals_entrou';
+        var jaEntrou = false;
+        try { jaEntrou = localStorage.getItem(CHAVE) === '1'; } catch (e) {}
+        document.querySelectorAll('.loader [data-target-loader]').forEach(function (b) {
+          b.addEventListener('click', function () { try { localStorage.setItem(CHAVE, '1'); } catch (e) {} });
+        });
+        var caminho = location.pathname.replace(/\/+$/, '');
+        if (!jaEntrou && (caminho === '' || caminho === '/index.php')) return;
+        var entrar = function () {
+          var b = document.querySelector('.loader .loader__audio-disable');
+          if (b) b.click();
+        };
+        if (document.body.classList.contains('loader__ready')) return entrar();
+        var obs = new MutationObserver(function () {
+          if (document.body.classList.contains('loader__ready')) { obs.disconnect(); entrar(); }
+        });
+        obs.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+      })();
+    </script><canvas width="1069" height="697" style="display: block; width: 1069px; height: 697px;" class="canvas__view"></canvas>
   
 
 <div style="overflow: hidden; pointer-events: none; width: 1069px; height: 697px; perspective: 1105.3px;" class="renderer__domElement"><div style="transform-style: preserve-3d; pointer-events: none; width: 1069px; height: 697px; transform: translateZ(1105.3px) matrix3d(0.953174, 0.206935, 0.220539, 0, 0, -0.72924, 0.684258, 0, -0.302423, 0.652217, 0.695092, 0, 0, 0, -396.973, 1) translate(534.5px, 348.5px);"><div draggable="false" style="position: absolute; pointer-events: auto; user-select: none; transform: translate(-50%, -50%) matrix3d(0.0269995, 0, 0.000164948, 0, 0, -0.027, 0, 0, -0.000164948, 0, 0.0269995, 0, 0, 0, 100, 1);"></div><div class="sector__main-content" reference-data-sector="economics" draggable="false" style="position: absolute; pointer-events: none; user-select: none; opacity: 3.95253e-323; transform: translate(-50%, -50%) matrix3d(0.0269995, 0, 0.000164948, 0, 0, -0.027, 0, 0, -0.000164948, 0, 0.0269995, 0, -0.0274914, 3.24, 104.5, 1);">
@@ -4491,7 +4601,7 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
   
 </svg>
 </button>
-        <a class="icon__hover-trigger" target="_blank" href="https://numerals.com.br/blog/">Updates
+        <a class="icon__hover-trigger" target="_blank" href="https://www.linkedin.com/company/numerals">Updates
 <svg class="icon icon__round icon__size-small" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
   <circle class="icon__default-circle" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke"></circle>
@@ -4549,7 +4659,7 @@ C25.4,14.2,24.6,13.3,23.8,12.5z"></path>
   
 </svg>
 </a>
-        <a class="icon__hover-trigger" target="_blank" href="https://numerals.com.br/careers/ ">jobs
+        <a class="icon__hover-trigger" target="_blank" href="mailto:jobs@numerals.com.br">jobs
 <svg class="icon icon__round icon__size-small" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 
   <circle class="icon__default-circle" cx="20" cy="20" r="19.5" vector-effect="non-scaling-stroke"></circle>

@@ -1,0 +1,48 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "numerals-mcp",
+    "title": "Numerals Token",
+    "version": "1.0.0"
+  },
+  "description": "Read-only MCP server for numerals.com.br. Numerals invests in startups (Web3/blockchain, programmable biology, computation & engineering, knowledge & data) and issues the Numerals Token. Gives business information and the site page as Markdown.",
+  "iconUrl": "https://numerals.com.br/ico/android-chrome-512x512.png",
+  "documentationUrl": "https://numerals.com.br/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://numerals.com.br/mcp/"
+  },
+  "endpoints": [
+    {
+      "type": "streamable-http",
+      "url": "https://numerals.com.br/mcp/"
+    }
+  ],
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_business_info",
+      "description": "What Numerals is, company data, contact details and key links.",
+      "annotations": { "readOnlyHint": true }
+    },
+    {
+      "name": "get_page",
+      "description": "The numerals.com.br page as Markdown.",
+      "annotations": { "readOnlyHint": true }
+    }
+  ],
+  "contact": {
+    "email": "contato@numerals.com.br",
+    "url": "https://numerals.com.br/"
+  }
+}

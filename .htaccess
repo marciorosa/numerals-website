@@ -1,0 +1,74 @@
+# numerals.com.br: regras da raiz (08/12/2026)
+# A pasta build/ herda estas regras (RewriteOptions inherit), por isso as regras usam caminhos absolutos.
+Options -Indexes
+DirectoryIndex index.php index.html
+AddDefaultCharset UTF-8
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+
+RewriteEngine On
+# Endereço único: www e http vão direto (um só 301) para https://numerals.com.br
+RewriteCond %{HTTP_HOST} ^www\.numerals\.com\.br$ [NC]
+RewriteRule ^ https://numerals.com.br%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^numerals\.com\.br$ [NC]
+RewriteCond %{HTTPS} off
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://numerals.com.br%{REQUEST_URI} [R=301,L]
+
+# Agentes de IA: página inicial em Markdown quando pedem "Accept: text/markdown"
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{REQUEST_METHOD} =GET
+RewriteCond %{REQUEST_URI} ^/(index\.php)?$
+RewriteRule ^ /index.md [L]
+
+# Seções da página (o menu muda o endereço pelo JavaScript): abrir o link direto também funciona.
+# /sobre abre a tela inicial, a mesma do clique no logo.
+RewriteCond %{REQUEST_URI} ^/(buildchain|crypto|biology|engineering|economics|galaxy|sobre|landing)/?$ [NC]
+RewriteRule ^ /index.php [L]
+
+# Servidor MCP (sem a barra final também funciona, inclusive para POST)
+RewriteCond %{REQUEST_URI} ^/mcp$
+RewriteRule ^ /mcp/index.php [L]
+
+# Para agentes de IA: cabeçalho Link na página inicial apontando para o llms.txt, o Markdown e o cartão MCP.
+# Sem aspas internas: o LiteSpeed não remove as barras de \" e o cabeçalho sairia inválido.
+<IfModule mod_headers.c>
+<Files "index.php">
+Header append Link "<https://numerals.com.br/llms.txt>; rel=describedby; type=text/plain"
+Header append Link "<https://numerals.com.br/index.md>; rel=alternate; type=text/markdown"
+Header append Link "<https://numerals.com.br/.well-known/mcp/server-card.json>; rel=mcp-server-card"
+Header append Vary "Accept"
+</Files>
+<Files "index.md">
+Header set Vary "Accept"
+Header set X-Robots-Tag "noindex"
+Header append Link "<https://numerals.com.br/>; rel=canonical"
+</Files>
+</IfModule>
+
+# Arquivos internos nunca são servidos
+<FilesMatch "^(\.env.*|.*\.sql|error_log|\.DS_Store)$">
+Require all denied
+</FilesMatch>
+
+# Compressão e cache de arquivos estáticos
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/plain text/markdown text/xml application/xml application/javascript application/json image/svg+xml
+</IfModule>
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/png "access plus 1 month"
+ExpiresByType image/jpeg "access plus 1 month"
+ExpiresByType image/gif "access plus 1 month"
+ExpiresByType image/webp "access plus 1 month"
+ExpiresByType image/svg+xml "access plus 1 month"
+ExpiresByType image/x-icon "access plus 1 month"
+ExpiresByType font/woff2 "access plus 1 year"
+ExpiresByType font/woff "access plus 1 year"
+ExpiresByType text/css "access plus 1 month"
+ExpiresByType application/javascript "access plus 1 month"
+ExpiresByType audio/wav "access plus 1 month"
+ExpiresByType audio/x-wav "access plus 1 month"
+ExpiresByType audio/mp4 "access plus 1 month"
+ExpiresByType audio/x-m4a "access plus 1 month"
+</IfModule>

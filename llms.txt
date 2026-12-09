@@ -1,0 +1,31 @@
+# Numerals Token
+
+> A Numerals (M&C LTDA, CNPJ 68.716.930/0001-80) investe em startups e iniciativas de tecnologia criteriosamente selecionadas: Web3 e blockchain, biologia programável, computação e engenharia, conhecimento e dados. Também desenvolve software financeiro e o Numerals Token. Fica em Campinas (SP), Brasil.
+
+Endereço: Rua Gustavo Ambrust, 36 - Cambuí, Campinas - SP, Brasil
+
+Contato: contato@numerals.com.br · +55 11 94492-0944 (telefone e WhatsApp)
+
+O site tem uma página só. Ela também é entregue em Markdown quando pedida com o cabeçalho `Accept: text/markdown`. Há um servidor MCP somente leitura em https://numerals.com.br/mcp/ (cartão: https://numerals.com.br/.well-known/mcp/server-card.json).
+
+## Site
+
+- [Início](https://numerals.com.br/): o que a Numerals faz, setores em que investe e contato
+- [Início em Markdown](https://numerals.com.br/index.md): o mesmo conteúdo em texto simples
+
+## Numerals Token
+
+- [Whitepaper](https://token.numerals.com.br/white-paper): como funciona o Numerals Token
+- [Cadastro](https://token.numerals.com.br/register): criar conta de investidor
+- [Login](https://token.numerals.com.br/login): área do investidor
+
+## Documentos
+
+- [Termos de Uso](https://token.numerals.com.br/terms-and-condition)
+- [Política de Privacidade](https://token.numerals.com.br/privacy-policy)
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/company/numerals)
+- [Instagram](https://www.instagram.com/numerals)
+- [X (Twitter)](https://x.com/buildinbrazil)

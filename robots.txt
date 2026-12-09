@@ -1,0 +1,11 @@
+# Sinais de uso do conteúdo (contentsignals.org):
+# search = aparecer em buscadores; ai-input = ser usado em respostas de IA com link para o site;
+# ai-train = usar o conteúdo para treinar modelos de IA.
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
+Allow: /
+Disallow: /build/
+Disallow: /token/
+Disallow: /dev_version/
+
+Sitemap: https://numerals.com.br/sitemap.xml
